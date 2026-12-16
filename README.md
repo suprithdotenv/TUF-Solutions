@@ -6,13 +6,13 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **27** | 2 | 16 | 9 | `2026-12-16` |
+| **28** | 2 | 16 | 10 | `2026-12-16` |
 
 ---
 
 ## 🗂️ Solved Problems Index
 
-### DSA (27)
+### DSA (28)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
@@ -40,9 +40,10 @@
 | 0022 | [77. Search in a 2D Matrix](./DSA/Arrays/search-in-a-2d-matrix) | [CPP](./DSA/Arrays/search-in-a-2d-matrix/solution.cpp) | 🟡 Medium | `Arrays` | `2026-12-15` |
 | 0023 | [69. Serialize and De-serialize BT](./DSA/Trees/serialize-and-de-serialize-bt) | [CPP](./DSA/Trees/serialize-and-de-serialize-bt/solution.cpp) | 🔴 Hard | `Trees` | `2026-12-15` |
 | 0024 | [63. Single Number - I](./DSA/Bit-Manipulation/single-number---i) | [CPP](./DSA/Bit-Manipulation/single-number---i/solution.cpp) | 🟢 Easy | `Bit-Manipulation` | `2026-12-09` |
-| 0025 | [98. Top K Frequent Elements](./DSA/General/top-k-frequent-elements) | [CPP](./DSA/General/top-k-frequent-elements/solution.cpp) | ⚪ Unspecified | `General` | `2026-12-15` |
-| 0026 | [Traversal In Linked List](./DSA/Linked-List/traversal-in-linked-list) | [Solution-1](./DSA/Linked-List/traversal-in-linked-list/Solution-1.cpp) | ⚪ Unspecified | `Linked-List` | `2026-11-23` |
-| 0027 | [61. Word Search](./DSA/Backtracking/word-search) | [CPP](./DSA/Backtracking/word-search/solution.cpp) | 🔴 Hard | `Backtracking` | `2026-12-15` |
+| 0025 | [92. Sudoku Solver](./DSA/Backtracking/sudoko-solver) | [CPP](./DSA/Backtracking/sudoko-solver/solution.cpp) | 🔴 Hard | `Backtracking` | `2026-12-16` |
+| 0026 | [98. Top K Frequent Elements](./DSA/General/top-k-frequent-elements) | [CPP](./DSA/General/top-k-frequent-elements/solution.cpp) | ⚪ Unspecified | `General` | `2026-12-15` |
+| 0027 | [Traversal In Linked List](./DSA/Linked-List/traversal-in-linked-list) | [Solution-1](./DSA/Linked-List/traversal-in-linked-list/Solution-1.cpp) | ⚪ Unspecified | `Linked-List` | `2026-11-23` |
+| 0028 | [61. Word Search](./DSA/Backtracking/word-search) | [CPP](./DSA/Backtracking/word-search/solution.cpp) | 🔴 Hard | `Backtracking` | `2026-12-15` |
 
 ---
 
