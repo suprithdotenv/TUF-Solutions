@@ -6,13 +6,13 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **51** | 2 | 30 | 19 | `2026-12-17` |
+| **52** | 2 | 30 | 20 | `2026-12-17` |
 
 ---
 
 ## 🗂️ Solved Problems Index
 
-### DSA (51)
+### DSA (52)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
@@ -29,45 +29,46 @@ POTD](./DSA/Dynamic-Programming/0-and-1-knapsack) | [CPP](./DSA/Dynamic-Programm
 | 0010 | [71. Cheapest flight within K stops](./DSA/Heaps/cheapest-flight-within-k-stops) | [CPP](./DSA/Heaps/cheapest-flight-within-k-stops/solution.cpp) | 🔴 Hard | `Heaps` | `2026-12-15` |
 | 0011 | [105. Check for symmetrical BTs](./DSA/Trees/check-for-symmetrical-bts) | [CPP](./DSA/Trees/check-for-symmetrical-bts/solution.cpp) | 🟡 Medium | `Trees` | `2026-12-16` |
 | 0012 | [95. Coin change II](./DSA/General/coin-change-ii) | [CPP](./DSA/General/coin-change-ii/solution.cpp) | 🔴 Hard | `General` | `2026-12-16` |
-| 0013 | [901. Deletion of the head of LL](./DSA/Linked-List/deletion-of-the-head-of-ll) | [CPP](./DSA/Linked-List/deletion-of-the-head-of-ll/solution.cpp) | 🟡 Medium | `Linked-List` | `2026-12-01` |
-| 0014 | [914. Deletion of the tail of Linked List](./DSA/Linked-List/deletion-of-the-tail-of-ll) | [CPP](./DSA/Linked-List/deletion-of-the-tail-of-ll/solution.cpp) | 🟡 Medium | `Linked-List` | `2026-12-01` |
-| 0015 | [109. Dijkstra's algorithm](./DSA/Graphs/dijkstra's-algorithm) | [CPP](./DSA/Graphs/dijkstra's-algorithm/solution.cpp) | 🟡 Medium | `Graphs` | `2026-12-16` |
-| 0016 | [66. Edit distance](./DSA/General/edit-distance) | [CPP](./DSA/General/edit-distance/solution.cpp) | 🔴 Hard | `General` | `2026-12-15` |
-| 0017 | [157. Find Middle of Linked List](./DSA/Linked-List/find-middle-of-linked-list) | [CPP](./DSA/Linked-List/find-middle-of-linked-list/solution.cpp) | 🟢 Easy | `Linked-List` | `2026-12-06` |
-| 0018 | [127. Floyd warshall algorithm](./DSA/General/floyd-warshall-algorithm) | [CPP](./DSA/General/floyd-warshall-algorithm/solution.cpp) | 🔴 Hard | `General` | `2026-12-17` |
-| 0019 | [90. Graph Valid Tree](./DSA/Trees/graph-valid-tree) | [CPP](./DSA/Trees/graph-valid-tree/solution.cpp) | ⚪ Unspecified | `Trees` | `2026-12-16` |
-| 0020 | [99. House robber](./DSA/General/house-robber) | [CPP](./DSA/General/house-robber/solution.cpp) | 🟡 Medium | `General` | `2026-12-15` |
-| 0021 | [954. Insertion at the Kth position of Linked List](./DSA/Linked-List/insertion-at-the-kth-position-of-ll) | [CPP](./DSA/Linked-List/insertion-at-the-kth-position-of-ll/solution.cpp) | 🟡 Medium | `Linked-List` | `2026-12-02` |
-| 0022 | [91. Koko eating bananas](./DSA/General/koko-eating-bananas) | [CPP](./DSA/General/koko-eating-bananas/solution.cpp) | 🔴 Hard | `General` | `2026-12-15` |
-| 0023 | [121. Kth largest element in a stream of running integers](./DSA/Heaps/kth-largest-element-in-a-stream-of-running-integers) | [CPP](./DSA/Heaps/kth-largest-element-in-a-stream-of-running-integers/solution.cpp) | 🔴 Hard | `Heaps` | `2026-12-17` |
-| 0024 | [55. LCA in BST](./DSA/Trees/lca-in-bst) | [CPP](./DSA/Trees/lca-in-bst/solution.cpp) | 🟡 Medium | `Trees` | `2026-12-15` |
-| 0025 | [88. Lowest Common Ancestor in BT](./DSA/Trees/lca-in-bt) | [CPP](./DSA/Trees/lca-in-bt/solution.cpp) | 🔴 Hard | `Trees` | `2026-12-16` |
-| 0026 | [79. Longest Common Prefix](./DSA/General/longest-common-prefix) | [CPP](./DSA/General/longest-common-prefix/solution.cpp) | 🟡 Medium | `General` | `2026-12-15` |
-| 0027 | [108. Longest Increasing Path in a Matrix](./DSA/Arrays/longest-increasing-path-in-a-matrix) | [CPP](./DSA/Arrays/longest-increasing-path-in-a-matrix/solution.cpp) | ⚪ Unspecified | `Arrays` | `2026-12-16` |
-| 0028 | [106. Longest Repeating Character Replacement](./DSA/General/longest-repeating-character-replacement) | [CPP](./DSA/General/longest-repeating-character-replacement/solution.cpp) | 🔴 Hard | `General` | `2026-12-16` |
-| 0029 | [96. Maximum Width of BT](./DSA/General/maximum-width-of-bt) | [CPP](./DSA/General/maximum-width-of-bt/solution.cpp) | 🔴 Hard | `General` | `2026-12-16` |
-| 0030 | [115. Maximum Xor with an element from an array](./DSA/Bit-Manipulation/maximum-xor-with-an-element-from-an-array) | [CPP](./DSA/Bit-Manipulation/maximum-xor-with-an-element-from-an-array/solution.cpp) | 🔴 Hard | `Bit-Manipulation` | `2026-12-17` |
-| 0031 | [120. Merge Overlapping Subintervals](./DSA/General/merge-overlapping-subintervals) | [CPP](./DSA/General/merge-overlapping-subintervals/solution.cpp) | ⚪ Unspecified | `General` | `2026-12-17` |
-| 0032 | [117. Minimum number of bracket reversals to make an expression balanced](./DSA/General/minimum-number-of-bracket-reversals-to-make-an-expression-balanced) | [CPP](./DSA/General/minimum-number-of-bracket-reversals-to-make-an-expression-balanced/solution.cpp) | 🟡 Medium | `General` | `2026-12-17` |
-| 0033 | [123. Minimum time taken to burn the BT from a given Node](./DSA/General/minimum-time-taken-to-burn-the-bt-from-a-given-node) | [CPP](./DSA/General/minimum-time-taken-to-burn-the-bt-from-a-given-node/solution.cpp) | 🔴 Hard | `General` | `2026-12-17` |
-| 0034 | [130. Morris Preorder Traversal](./DSA/Trees/morris-preorder-traversal-) | [CPP](./DSA/Trees/morris-preorder-traversal-/solution.cpp) | 🔴 Hard | `Trees` | `2026-12-17` |
-| 0035 | [76. N Queen](./DSA/General/n-queen) | [CPP](./DSA/General/n-queen/solution.cpp) | 🔴 Hard | `Backtracking` | `2026-12-15` |
-| 0036 | [125. Ninja's training](./DSA/General/ninja's-training) | [CPP](./DSA/General/ninja's-training/solution.cpp) | 🟡 Medium | `General` | `2026-12-17` |
-| 0037 | [89. Non-overlapping Intervals](./DSA/General/non-overlapping-intervals) | [CPP](./DSA/General/non-overlapping-intervals/solution.cpp) | 🟡 Medium | `General` | `2026-12-16` |
-| 0038 | [100. Number of Connected Components in an Undirected Graph](./DSA/Graphs/number-of-connected-components-in-an-undirected-graph) | [CPP](./DSA/Graphs/number-of-connected-components-in-an-undirected-graph/solution.cpp) | 🟡 Medium | `Graphs` | `2026-12-16` |
-| 0039 | [107. Print the matrix in spiral manner](./DSA/Arrays/print-the-matrix-in-spiral-manner) | [CPP](./DSA/Arrays/print-the-matrix-in-spiral-manner/solution.cpp) | 🟡 Medium | `Arrays` | `2026-12-16` |
-| 0040 | [81. Remove Nth node from the back of the LL](./DSA/Linked-List/remove-nth-node-from-the-back-of-the-ll) | [CPP](./DSA/Linked-List/remove-nth-node-from-the-back-of-the-ll/solution.cpp) | 🟡 Medium | `Linked-List` | `2026-12-16` |
-| 0041 | [87. Roman to Integer](./DSA/General/roman-to-integer) | [CPP](./DSA/General/roman-to-integer/solution.cpp) | ⚪ Unspecified | `General` | `2026-12-15` |
-| 0042 | [77. Search in a 2D Matrix](./DSA/Arrays/search-in-a-2d-matrix) | [CPP](./DSA/Arrays/search-in-a-2d-matrix/solution.cpp) | 🟡 Medium | `Arrays` | `2026-12-15` |
-| 0043 | [110. Segregate odd and even nodes in Linked List](./DSA/Linked-List/segregate-odd-and-even-nodes-in-ll) | [CPP](./DSA/Linked-List/segregate-odd-and-even-nodes-in-ll/solution.cpp) | 🟡 Medium | `Linked-List` | `2026-12-17` |
-| 0044 | [69. Serialize and De-serialize BT](./DSA/Trees/serialize-and-de-serialize-bt) | [CPP](./DSA/Trees/serialize-and-de-serialize-bt/solution.cpp) | 🔴 Hard | `Trees` | `2026-12-15` |
-| 0045 | [63. Single Number - I](./DSA/Bit-Manipulation/single-number---i) | [CPP](./DSA/Bit-Manipulation/single-number---i/solution.cpp) | 🟢 Easy | `Bit-Manipulation` | `2026-12-09` |
-| 0046 | [124. Sort LL](./DSA/Linked-List/sort-ll) | [CPP](./DSA/Linked-List/sort-ll/solution.cpp) | 🟡 Medium | `Linked-List` | `2026-12-17` |
-| 0047 | [128. Subsets II](./DSA/Recursion/subsets-ii) | [CPP](./DSA/Recursion/subsets-ii/solution.cpp) | 🟡 Medium | `Recursion` | `2026-12-17` |
-| 0048 | [92. Sudoku Solver](./DSA/Backtracking/sudoko-solver) | [CPP](./DSA/Backtracking/sudoko-solver/solution.cpp) | 🔴 Hard | `Backtracking` | `2026-12-16` |
-| 0049 | [98. Top K Frequent Elements](./DSA/General/top-k-frequent-elements) | [CPP](./DSA/General/top-k-frequent-elements/solution.cpp) | ⚪ Unspecified | `General` | `2026-12-15` |
-| 0050 | [Traversal In Linked List](./DSA/Linked-List/traversal-in-linked-list) | [Solution-1](./DSA/Linked-List/traversal-in-linked-list/Solution-1.cpp) | ⚪ Unspecified | `Linked-List` | `2026-11-23` |
-| 0051 | [61. Word Search](./DSA/Backtracking/word-search) | [CPP](./DSA/Backtracking/word-search/solution.cpp) | 🔴 Hard | `Backtracking` | `2026-12-15` |
+| 0013 | [131. Count Inversions](./DSA/General/count-inversions) | [CPP](./DSA/General/count-inversions/solution.cpp) | 🔴 Hard | `General` | `2026-12-17` |
+| 0014 | [901. Deletion of the head of LL](./DSA/Linked-List/deletion-of-the-head-of-ll) | [CPP](./DSA/Linked-List/deletion-of-the-head-of-ll/solution.cpp) | 🟡 Medium | `Linked-List` | `2026-12-01` |
+| 0015 | [914. Deletion of the tail of Linked List](./DSA/Linked-List/deletion-of-the-tail-of-ll) | [CPP](./DSA/Linked-List/deletion-of-the-tail-of-ll/solution.cpp) | 🟡 Medium | `Linked-List` | `2026-12-01` |
+| 0016 | [109. Dijkstra's algorithm](./DSA/Graphs/dijkstra's-algorithm) | [CPP](./DSA/Graphs/dijkstra's-algorithm/solution.cpp) | 🟡 Medium | `Graphs` | `2026-12-16` |
+| 0017 | [66. Edit distance](./DSA/General/edit-distance) | [CPP](./DSA/General/edit-distance/solution.cpp) | 🔴 Hard | `General` | `2026-12-15` |
+| 0018 | [157. Find Middle of Linked List](./DSA/Linked-List/find-middle-of-linked-list) | [CPP](./DSA/Linked-List/find-middle-of-linked-list/solution.cpp) | 🟢 Easy | `Linked-List` | `2026-12-06` |
+| 0019 | [127. Floyd warshall algorithm](./DSA/General/floyd-warshall-algorithm) | [CPP](./DSA/General/floyd-warshall-algorithm/solution.cpp) | 🔴 Hard | `General` | `2026-12-17` |
+| 0020 | [90. Graph Valid Tree](./DSA/Trees/graph-valid-tree) | [CPP](./DSA/Trees/graph-valid-tree/solution.cpp) | ⚪ Unspecified | `Trees` | `2026-12-16` |
+| 0021 | [99. House robber](./DSA/General/house-robber) | [CPP](./DSA/General/house-robber/solution.cpp) | 🟡 Medium | `General` | `2026-12-15` |
+| 0022 | [954. Insertion at the Kth position of Linked List](./DSA/Linked-List/insertion-at-the-kth-position-of-ll) | [CPP](./DSA/Linked-List/insertion-at-the-kth-position-of-ll/solution.cpp) | 🟡 Medium | `Linked-List` | `2026-12-02` |
+| 0023 | [91. Koko eating bananas](./DSA/General/koko-eating-bananas) | [CPP](./DSA/General/koko-eating-bananas/solution.cpp) | 🔴 Hard | `General` | `2026-12-15` |
+| 0024 | [121. Kth largest element in a stream of running integers](./DSA/Heaps/kth-largest-element-in-a-stream-of-running-integers) | [CPP](./DSA/Heaps/kth-largest-element-in-a-stream-of-running-integers/solution.cpp) | 🔴 Hard | `Heaps` | `2026-12-17` |
+| 0025 | [55. LCA in BST](./DSA/Trees/lca-in-bst) | [CPP](./DSA/Trees/lca-in-bst/solution.cpp) | 🟡 Medium | `Trees` | `2026-12-15` |
+| 0026 | [88. Lowest Common Ancestor in BT](./DSA/Trees/lca-in-bt) | [CPP](./DSA/Trees/lca-in-bt/solution.cpp) | 🔴 Hard | `Trees` | `2026-12-16` |
+| 0027 | [79. Longest Common Prefix](./DSA/General/longest-common-prefix) | [CPP](./DSA/General/longest-common-prefix/solution.cpp) | 🟡 Medium | `General` | `2026-12-15` |
+| 0028 | [108. Longest Increasing Path in a Matrix](./DSA/Arrays/longest-increasing-path-in-a-matrix) | [CPP](./DSA/Arrays/longest-increasing-path-in-a-matrix/solution.cpp) | ⚪ Unspecified | `Arrays` | `2026-12-16` |
+| 0029 | [106. Longest Repeating Character Replacement](./DSA/General/longest-repeating-character-replacement) | [CPP](./DSA/General/longest-repeating-character-replacement/solution.cpp) | 🔴 Hard | `General` | `2026-12-16` |
+| 0030 | [96. Maximum Width of BT](./DSA/General/maximum-width-of-bt) | [CPP](./DSA/General/maximum-width-of-bt/solution.cpp) | 🔴 Hard | `General` | `2026-12-16` |
+| 0031 | [115. Maximum Xor with an element from an array](./DSA/Bit-Manipulation/maximum-xor-with-an-element-from-an-array) | [CPP](./DSA/Bit-Manipulation/maximum-xor-with-an-element-from-an-array/solution.cpp) | 🔴 Hard | `Bit-Manipulation` | `2026-12-17` |
+| 0032 | [120. Merge Overlapping Subintervals](./DSA/General/merge-overlapping-subintervals) | [CPP](./DSA/General/merge-overlapping-subintervals/solution.cpp) | ⚪ Unspecified | `General` | `2026-12-17` |
+| 0033 | [117. Minimum number of bracket reversals to make an expression balanced](./DSA/General/minimum-number-of-bracket-reversals-to-make-an-expression-balanced) | [CPP](./DSA/General/minimum-number-of-bracket-reversals-to-make-an-expression-balanced/solution.cpp) | 🟡 Medium | `General` | `2026-12-17` |
+| 0034 | [123. Minimum time taken to burn the BT from a given Node](./DSA/General/minimum-time-taken-to-burn-the-bt-from-a-given-node) | [CPP](./DSA/General/minimum-time-taken-to-burn-the-bt-from-a-given-node/solution.cpp) | 🔴 Hard | `General` | `2026-12-17` |
+| 0035 | [130. Morris Preorder Traversal](./DSA/Trees/morris-preorder-traversal-) | [CPP](./DSA/Trees/morris-preorder-traversal-/solution.cpp) | 🔴 Hard | `Trees` | `2026-12-17` |
+| 0036 | [76. N Queen](./DSA/General/n-queen) | [CPP](./DSA/General/n-queen/solution.cpp) | 🔴 Hard | `Backtracking` | `2026-12-15` |
+| 0037 | [125. Ninja's training](./DSA/General/ninja's-training) | [CPP](./DSA/General/ninja's-training/solution.cpp) | 🟡 Medium | `General` | `2026-12-17` |
+| 0038 | [89. Non-overlapping Intervals](./DSA/General/non-overlapping-intervals) | [CPP](./DSA/General/non-overlapping-intervals/solution.cpp) | 🟡 Medium | `General` | `2026-12-16` |
+| 0039 | [100. Number of Connected Components in an Undirected Graph](./DSA/Graphs/number-of-connected-components-in-an-undirected-graph) | [CPP](./DSA/Graphs/number-of-connected-components-in-an-undirected-graph/solution.cpp) | 🟡 Medium | `Graphs` | `2026-12-16` |
+| 0040 | [107. Print the matrix in spiral manner](./DSA/Arrays/print-the-matrix-in-spiral-manner) | [CPP](./DSA/Arrays/print-the-matrix-in-spiral-manner/solution.cpp) | 🟡 Medium | `Arrays` | `2026-12-16` |
+| 0041 | [81. Remove Nth node from the back of the LL](./DSA/Linked-List/remove-nth-node-from-the-back-of-the-ll) | [CPP](./DSA/Linked-List/remove-nth-node-from-the-back-of-the-ll/solution.cpp) | 🟡 Medium | `Linked-List` | `2026-12-16` |
+| 0042 | [87. Roman to Integer](./DSA/General/roman-to-integer) | [CPP](./DSA/General/roman-to-integer/solution.cpp) | ⚪ Unspecified | `General` | `2026-12-15` |
+| 0043 | [77. Search in a 2D Matrix](./DSA/Arrays/search-in-a-2d-matrix) | [CPP](./DSA/Arrays/search-in-a-2d-matrix/solution.cpp) | 🟡 Medium | `Arrays` | `2026-12-15` |
+| 0044 | [110. Segregate odd and even nodes in Linked List](./DSA/Linked-List/segregate-odd-and-even-nodes-in-ll) | [CPP](./DSA/Linked-List/segregate-odd-and-even-nodes-in-ll/solution.cpp) | 🟡 Medium | `Linked-List` | `2026-12-17` |
+| 0045 | [69. Serialize and De-serialize BT](./DSA/Trees/serialize-and-de-serialize-bt) | [CPP](./DSA/Trees/serialize-and-de-serialize-bt/solution.cpp) | 🔴 Hard | `Trees` | `2026-12-15` |
+| 0046 | [63. Single Number - I](./DSA/Bit-Manipulation/single-number---i) | [CPP](./DSA/Bit-Manipulation/single-number---i/solution.cpp) | 🟢 Easy | `Bit-Manipulation` | `2026-12-09` |
+| 0047 | [124. Sort LL](./DSA/Linked-List/sort-ll) | [CPP](./DSA/Linked-List/sort-ll/solution.cpp) | 🟡 Medium | `Linked-List` | `2026-12-17` |
+| 0048 | [128. Subsets II](./DSA/Recursion/subsets-ii) | [CPP](./DSA/Recursion/subsets-ii/solution.cpp) | 🟡 Medium | `Recursion` | `2026-12-17` |
+| 0049 | [92. Sudoku Solver](./DSA/Backtracking/sudoko-solver) | [CPP](./DSA/Backtracking/sudoko-solver/solution.cpp) | 🔴 Hard | `Backtracking` | `2026-12-16` |
+| 0050 | [98. Top K Frequent Elements](./DSA/General/top-k-frequent-elements) | [CPP](./DSA/General/top-k-frequent-elements/solution.cpp) | ⚪ Unspecified | `General` | `2026-12-15` |
+| 0051 | [Traversal In Linked List](./DSA/Linked-List/traversal-in-linked-list) | [Solution-1](./DSA/Linked-List/traversal-in-linked-list/Solution-1.cpp) | ⚪ Unspecified | `Linked-List` | `2026-11-23` |
+| 0052 | [61. Word Search](./DSA/Backtracking/word-search) | [CPP](./DSA/Backtracking/word-search/solution.cpp) | 🔴 Hard | `Backtracking` | `2026-12-15` |
 
 ---
 
