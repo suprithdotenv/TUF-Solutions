@@ -6,13 +6,13 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **149** | 41 | 69 | 39 | `2026-12-22` |
+| **150** | 42 | 69 | 39 | `2026-12-22` |
 
 ---
 
 ## 🗂️ Solved Problems Index
 
-### DSA (149)
+### DSA (150)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
@@ -158,14 +158,15 @@ POTD](./DSA/Dynamic-Programming/0-and-1-knapsack) | [CPP](./DSA/Dynamic-Programm
 | 0139 | [128. Subsets II](./DSA/Recursion/subsets-ii) | [CPP](./DSA/Recursion/subsets-ii/solution.cpp) | 🟡 Medium | `Recursion` | `2026-12-17` |
 | 0140 | [92. Sudoku Solver](./DSA/Backtracking/sudoko-solver) | [CPP](./DSA/Backtracking/sudoko-solver/solution.cpp) | 🔴 Hard | `Backtracking` | `2026-12-16` |
 | 0141 | [682. Sum of Digits in the Minimum Number](./DSA/General/sum-of-digits-in-the-minimum-number) | [PY](./DSA/General/sum-of-digits-in-the-minimum-number/solution.py) | ⚪ Unspecified | `General` | `2026-12-20` |
-| 0142 | [805. Swap Two Numbers](./DSA/General/swap-two-numbers) | [PY](./DSA/General/swap-two-numbers/solution.py) | 🟢 Easy | `General` | `2026-12-21` |
-| 0143 | [98. Top K Frequent Elements](./DSA/General/top-k-frequent-elements) | [CPP](./DSA/General/top-k-frequent-elements/solution.cpp) | ⚪ Unspecified | `General` | `2026-12-15` |
-| 0144 | [Traversal In Linked List](./DSA/Linked-List/traversal-in-linked-list) | [Solution-1](./DSA/Linked-List/traversal-in-linked-list/Solution-1.cpp) | ⚪ Unspecified | `Linked-List` | `2026-11-23` |
-| 0145 | [376. Valid Word Abbreviation](./DSA/General/valid-word-abbreviation) | [PY](./DSA/General/valid-word-abbreviation/solution.py) | ⚪ Unspecified | `General` | `2026-12-19` |
-| 0146 | [618. Valid Word Square](./DSA/General/valid-word-square) | [PY](./DSA/General/valid-word-square/solution.py) | ⚪ Unspecified | `General` | `2026-12-20` |
-| 0147 | [811. Winner of the Linked List Game](./DSA/Linked-List/winner-of-the-linked-list-game) | [PY](./DSA/Linked-List/winner-of-the-linked-list-game/solution.py) | 🟢 Easy | `Linked-List` | `2026-12-21` |
-| 0148 | [61. Word Search](./DSA/Backtracking/word-search) | [CPP](./DSA/Backtracking/word-search/solution.cpp) | 🔴 Hard | `Backtracking` | `2026-12-15` |
-| 0149 | [156. Z function](./DSA/General/z-function) | [PY](./DSA/General/z-function/solution.py) | 🔴 Hard | `General` | `2026-12-18` |
+| 0142 | [848. Sum of First N Natural Numbers](./DSA/General/sum-of-first-n-natural-numbers-difficulty) | [PY](./DSA/General/sum-of-first-n-natural-numbers-difficulty/solution.py) | 🟢 Easy | `General` | `2026-12-22` |
+| 0143 | [805. Swap Two Numbers](./DSA/General/swap-two-numbers) | [PY](./DSA/General/swap-two-numbers/solution.py) | 🟢 Easy | `General` | `2026-12-21` |
+| 0144 | [98. Top K Frequent Elements](./DSA/General/top-k-frequent-elements) | [CPP](./DSA/General/top-k-frequent-elements/solution.cpp) | ⚪ Unspecified | `General` | `2026-12-15` |
+| 0145 | [Traversal In Linked List](./DSA/Linked-List/traversal-in-linked-list) | [Solution-1](./DSA/Linked-List/traversal-in-linked-list/Solution-1.cpp) | ⚪ Unspecified | `Linked-List` | `2026-11-23` |
+| 0146 | [376. Valid Word Abbreviation](./DSA/General/valid-word-abbreviation) | [PY](./DSA/General/valid-word-abbreviation/solution.py) | ⚪ Unspecified | `General` | `2026-12-19` |
+| 0147 | [618. Valid Word Square](./DSA/General/valid-word-square) | [PY](./DSA/General/valid-word-square/solution.py) | ⚪ Unspecified | `General` | `2026-12-20` |
+| 0148 | [811. Winner of the Linked List Game](./DSA/Linked-List/winner-of-the-linked-list-game) | [PY](./DSA/Linked-List/winner-of-the-linked-list-game/solution.py) | 🟢 Easy | `Linked-List` | `2026-12-21` |
+| 0149 | [61. Word Search](./DSA/Backtracking/word-search) | [CPP](./DSA/Backtracking/word-search/solution.cpp) | 🔴 Hard | `Backtracking` | `2026-12-15` |
+| 0150 | [156. Z function](./DSA/General/z-function) | [PY](./DSA/General/z-function/solution.py) | 🔴 Hard | `General` | `2026-12-18` |
 
 ---
 
