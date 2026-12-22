@@ -1,0 +1,6 @@
+class Solution:
+    def linearSearch(self, nums, target):
+        for i, x in enumerate(nums):
+            if x == target:
+                return i
+        return -1
