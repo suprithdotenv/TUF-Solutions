@@ -6,7 +6,7 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **159** | 51 | 69 | 39 | `2026-12-22` |
+| **159** | 51 | 69 | 39 | `2026-12-23` |
 
 ---
 
@@ -16,8 +16,7 @@
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
-| 0001 | [186. 0 and 1 Knapsack
-POTD](./DSA/Dynamic-Programming/0-and-1-knapsack) | [CPP](./DSA/Dynamic-Programming/0-and-1-knapsack/solution.cpp) | 🟡 Medium | `Dynamic-Programming` | `2026-12-17` |
+| 0001 | [0 And 1 Knapsack](./DSA/Dynamic-Programming/0-and-1-knapsack) | [CPP](./DSA/Dynamic-Programming/0-and-1-knapsack/solution.cpp) | 🟡 Medium | `Dynamic-Programming` | `2026-12-17` |
 | 0002 | [169. 4 Sum](./DSA/General/4-sum) | [PY](./DSA/General/4-sum/solution.py) | 🔴 Hard | `General` | `2026-12-18` |
 | 0003 | [82. Accounts merge](./DSA/General/accounts-merge) | [CPP](./DSA/General/accounts-merge/solution.cpp) | 🟡 Medium | `General` | `2026-12-16` |
 | 0004 | [93. Add two numbers in Linked List](./DSA/Linked-List/add-two-numbers-in-ll) | [CPP](./DSA/Linked-List/add-two-numbers-in-ll/solution.cpp) | 🟡 Medium | `Linked-List` | `2026-12-16` |
