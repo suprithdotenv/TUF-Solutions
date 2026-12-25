@@ -6,13 +6,13 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **181** | 72 | 70 | 39 | `2026-12-25` |
+| **182** | 72 | 71 | 39 | `2026-12-25` |
 
 ---
 
 ## 🗂️ Solved Problems Index
 
-### DSA (181)
+### DSA (182)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
@@ -23,180 +23,181 @@
 | 0005 | [139. Aggressive Cows](./DSA/General/aggressive-cows) | [PY](./DSA/General/aggressive-cows/solution.py) | 🔴 Hard | `General` | `2026-12-18` |
 | 0006 | [64. Alien Dictionary](./DSA/General/alient-dictionary) | [CPP](./DSA/General/alient-dictionary/solution.cpp) | 🔴 Hard | `General` | `2026-12-15` |
 | 0007 | [495. Armstrong Number](./DSA/General/armstrong-number) | [PY](./DSA/General/armstrong-number/solution.py) | ⚪ Unspecified | `General` | `2026-12-19` |
-| 0008 | [508. Array Transformation](./DSA/Arrays/array-transformation) | [PY](./DSA/Arrays/array-transformation/solution.py) | 🟢 Easy | `Arrays` | `2026-12-19` |
-| 0009 | [699. Array Upper Bound](./DSA/Arrays/array-upper-bound) | [PY](./DSA/Arrays/array-upper-bound/solution.py) | 🟢 Easy | `Arrays` | `2026-12-21` |
-| 0010 | [104. Assign Cookies](./DSA/General/assign-cookies) | [CPP](./DSA/General/assign-cookies/solution.cpp) | 🟡 Medium | `General` | `2026-12-15` |
-| 0011 | [85. Asteroid Collision](./DSA/General/asteroid-collision) | [CPP](./DSA/General/asteroid-collision/solution.cpp) | 🟡 Medium | `General` | `2026-12-16` |
-| 0012 | [852. Average of All Elements in an Array](./DSA/Arrays/average-of-all-elements-in-an-array) | [PY](./DSA/Arrays/average-of-all-elements-in-an-array/solution.py) | 🟢 Easy | `Arrays` | `2026-12-22` |
-| 0013 | [164. Balanced Paranthesis](./DSA/General/balanced-paranthesis) | [PY](./DSA/General/balanced-paranthesis/solution.py) | 🟡 Medium | `General` | `2026-12-18` |
-| 0014 | [118. Bellman ford algorithm](./DSA/General/bellman-ford-algorithm) | [CPP](./DSA/General/bellman-ford-algorithm/solution.cpp) | 🔴 Hard | `General` | `2026-12-17` |
-| 0015 | [159. Best time to buy and sell stock III](./DSA/General/best-time-to-buy-and-sell-stock-iii) | [PY](./DSA/General/best-time-to-buy-and-sell-stock-iii/solution.py) | 🔴 Hard | `General` | `2026-12-18` |
-| 0016 | [162. Best time to buy and sell stock IV](./DSA/General/best-time-to-buy-and-sell-stock-iv) | [PY](./DSA/General/best-time-to-buy-and-sell-stock-iv/solution.py) | 🔴 Hard | `General` | `2026-12-18` |
-| 0017 | [494. Bitwise OR of Adjacent Elements](./DSA/Bit-Manipulation/bitwise-or-of-adjacent-elements) | [PY](./DSA/Bit-Manipulation/bitwise-or-of-adjacent-elements/solution.py) | ⚪ Unspecified | `Bit-Manipulation` | `2026-12-19` |
-| 0018 | [154. Book Allocation Problem](./DSA/General/book-allocation-problem) | [PY](./DSA/General/book-allocation-problem/solution.py) | 🔴 Hard | `General` | `2026-12-18` |
-| 0019 | [113. Bottom view of BT](./DSA/Trees/bottom-view-of-bt) | [CPP](./DSA/Trees/bottom-view-of-bt/solution.cpp) | 🟡 Medium | `Trees` | `2026-12-17` |
-| 0020 | [143. Bridges in graph](./DSA/Graphs/bridges-in-graph) | [PY](./DSA/Graphs/bridges-in-graph/solution.py) | 🔴 Hard | `Graphs` | `2026-12-18` |
-| 0021 | [73. Burst balloons](./DSA/General/burst-balloons) | [CPP](./DSA/General/burst-balloons/solution.cpp) | 🔴 Hard | `General` | `2026-12-15` |
-| 0022 | [833. Calculate Frequency of Characters in a String](./DSA/Strings/calculate-frequency-of-characters-in-a-string) | [PY](./DSA/Strings/calculate-frequency-of-characters-in-a-string/solution.py) | 🟢 Easy | `Strings` | `2026-12-22` |
-| 0023 | [988. Calculate the Area of a Circle](./DSA/General/calculate-the-area-of-a-circle) | [PY](./DSA/General/calculate-the-area-of-a-circle/solution.py) | 🟢 Easy | `General` | `2026-12-23` |
-| 0024 | [711. Capitalize First and Last Character of Each Word](./DSA/General/capitalize-first-and-last-character-of-each-word) | [PY](./DSA/General/capitalize-first-and-last-character-of-each-word/solution.py) | 🟢 Easy | `General` | `2026-12-21` |
-| 0025 | [837. Change Case of Each Character in a String](./DSA/Strings/change-case-of-each-character-in-a-string) | [PY](./DSA/Strings/change-case-of-each-character-in-a-string/solution.py) | 🟢 Easy | `Strings` | `2026-12-22` |
-| 0026 | [846. Change Every Letter with the Next Lexicographic](./DSA/Graphs/change-every-letter-with-the-next-lexicographic) | [PY](./DSA/Graphs/change-every-letter-with-the-next-lexicographic/solution.py) | 🟢 Easy | `Graphs` | `2026-12-22` |
-| 0027 | [71. Cheapest flight within K stops](./DSA/Heaps/cheapest-flight-within-k-stops) | [CPP](./DSA/Heaps/cheapest-flight-within-k-stops/solution.cpp) | 🔴 Hard | `Heaps` | `2026-12-15` |
-| 0028 | [745. Check for Perfect Number](./DSA/General/check-for-perfect-number) | [PY](./DSA/General/check-for-perfect-number/solution.py) | 🟢 Easy | `General` | `2026-12-21` |
-| 0029 | [105. Check for symmetrical BTs](./DSA/Trees/check-for-symmetrical-bts) | [CPP](./DSA/Trees/check-for-symmetrical-bts/solution.cpp) | 🟡 Medium | `Trees` | `2026-12-16` |
-| 0030 | [717. Check if a Number is Odd or Not](./DSA/General/check-if-a-number-is-odd-or-not) | [PY](./DSA/General/check-if-a-number-is-odd-or-not/solution.py) | 🟢 Easy | `General` | `2026-12-21` |
-| 0031 | [716. Check if an Array Is Consecutive](./DSA/Arrays/check-if-an-array-is-consecutive) | [PY](./DSA/Arrays/check-if-an-array-is-consecutive/solution.py) | 🟢 Easy | `Arrays` | `2026-12-21` |
-| 0032 | [1001. Check if Given Year is a Leap Year](./DSA/General/check-if-given-year-is-a-leap-year) | [PY](./DSA/General/check-if-given-year-is-a-leap-year/solution.py) | 🟢 Easy | `General` | `2026-12-23` |
-| 0033 | [725. Check if String Is Decomposable Into Value-Equal Substrings](./DSA/Strings/check-if-string-is-decomposable-into-value-equal-substrings) | [PY](./DSA/Strings/check-if-string-is-decomposable-into-value-equal-substrings/solution.py) | 🟢 Easy | `Strings` | `2026-12-21` |
-| 0034 | [743. Check if the Array is Sorted I](./DSA/Arrays/check-if-the-array-is-sorted-i) | [PY](./DSA/Arrays/check-if-the-array-is-sorted-i/solution.py) | 🟢 Easy | `Arrays` | `2026-12-21` |
-| 0035 | [333. Check if the Array is Sorted II](./DSA/Arrays/check-if-the-array-is-sorted-ii) | [PY](./DSA/Arrays/check-if-the-array-is-sorted-ii/solution.py) | 🟢 Easy | `Arrays` | `2026-12-19` |
-| 0036 | [730. Check if the i-th bit is Set or Not](./DSA/Bit-Manipulation/check-if-the-i-th-bit-is-set-or-not) | [PY](./DSA/Bit-Manipulation/check-if-the-i-th-bit-is-set-or-not/solution.py) | 🟢 Easy | `Bit-Manipulation` | `2026-12-21` |
-| 0037 | [134. Clone a LL with random and next pointer](./DSA/Linked-List/clone-a-ll-with-random-and-next-pointer) | [PY](./DSA/Linked-List/clone-a-ll-with-random-and-next-pointer/solution.py) | 🔴 Hard | `Linked-List` | `2026-12-18` |
-| 0038 | [95. Coin change II](./DSA/General/coin-change-ii) | [CPP](./DSA/General/coin-change-ii/solution.cpp) | 🔴 Hard | `General` | `2026-12-16` |
-| 0039 | [865. Concatenate One String to Another](./DSA/Strings/concatenate-one-string-to-another) | [PY](./DSA/Strings/concatenate-one-string-to-another/solution.py) | 🟢 Easy | `Strings` | `2026-12-22` |
-| 0040 | [503. Confusing Number](./DSA/General/confusing-number) | [PY](./DSA/General/confusing-number/solution.py) | ⚪ Unspecified | `General` | `2026-12-19` |
-| 0041 | [173. Construct a BST from a preorder traversal](./DSA/Trees/construct-a-bst-from-a-preorder-traversal) | [PY](./DSA/Trees/construct-a-bst-from-a-preorder-traversal/solution.py) | 🟡 Medium | `Trees` | `2026-12-18` |
-| 0042 | [335. Convert a Number to Hexadecimal](./DSA/General/convert-a-number-to-hexadecimal) | [PY](./DSA/General/convert-a-number-to-hexadecimal/solution.py) | 🟢 Easy | `General` | `2026-12-19` |
-| 0043 | [781. Count all Digits of a Number](./DSA/General/count-all-digits-of-a-number) | [PY](./DSA/General/count-all-digits-of-a-number/solution.py) | 🟢 Easy | `General` | `2026-12-21` |
-| 0044 | [637. Count Houses in a Circular Street](./DSA/Trees/count-houses-in-a-circular-street) | [PY](./DSA/Trees/count-houses-in-a-circular-street/solution.py) | 🟢 Easy | `Trees` | `2026-12-21` |
-| 0045 | [131. Count Inversions](./DSA/General/count-inversions) | [CPP](./DSA/General/count-inversions/solution.cpp) | 🔴 Hard | `General` | `2026-12-17` |
-| 0046 | [854. Count Nodes in Linked List](./DSA/Linked-List/count-nodes-in-linked-list) | [PY](./DSA/Linked-List/count-nodes-in-linked-list/solution.py) | 🟢 Easy | `Linked-List` | `2026-12-22` |
-| 0047 | [873. Count of odd numbers in Array](./DSA/Arrays/count-of-odd-numbers-in-array) | [PY](./DSA/Arrays/count-of-odd-numbers-in-array/solution.py) | 🟢 Easy | `Arrays` | `2026-12-22` |
-| 0048 | [790. Count of Prime Numbers till N](./DSA/General/count-of-prime-numbers-till-n) | [PY](./DSA/General/count-of-prime-numbers-till-n/solution.py) | 🟢 Easy | `General` | `2026-12-21` |
-| 0049 | [163. Count subarrays with given xor K](./DSA/Bit-Manipulation/count-subarrays-with-given-xor-k) | [PY](./DSA/Bit-Manipulation/count-subarrays-with-given-xor-k/solution.py) | 🔴 Hard | `Bit-Manipulation` | `2026-12-18` |
-| 0050 | [535. Count Substrings with Only One Distinct Letter](./DSA/Strings/count-substrings-with-only-one-distinct-letter) | [PY](./DSA/Strings/count-substrings-with-only-one-distinct-letter/solution.py) | ⚪ Unspecified | `Strings` | `2026-12-20` |
-| 0051 | [868. Count the Number of Words in a Given String](./DSA/Strings/count-the-number-of-words-in-a-given-strin) | [PY](./DSA/Strings/count-the-number-of-words-in-a-given-strin/solution.py) | 🟢 Easy | `Strings` | `2026-12-22` |
-| 0052 | [515. Count Triplets with Even XOR Set Bits I](./DSA/Bit-Manipulation/count-triplets-with-even-xor-set-bits-i) | [PY](./DSA/Bit-Manipulation/count-triplets-with-even-xor-set-bits-i/solution.py) | ⚪ Unspecified | `Bit-Manipulation` | `2026-12-19` |
-| 0053 | [882. Count Vowels, Consonants, and Spaces in a String](./DSA/Strings/count-vowels-consonants-and-spaces-in-a-string) | [PY](./DSA/Strings/count-vowels-consonants-and-spaces-in-a-string/solution.py) | 🟢 Easy | `Strings` | `2026-12-22` |
-| 0054 | [518. Counting Elements](./DSA/General/counting-elements) | [PY](./DSA/General/counting-elements/solution.py) | ⚪ Unspecified | `General` | `2026-12-20` |
-| 0055 | [519. Delete N Nodes After M Nodes of a Linked List](./DSA/Linked-List/delete-n-nodes-after-m-nodes-of-a-linked-list) | [PY](./DSA/Linked-List/delete-n-nodes-after-m-nodes-of-a-linked-list/solution.py) | 🟢 Easy | `Linked-List` | `2026-12-21` |
-| 0056 | [901. Deletion of the head of LL](./DSA/Linked-List/deletion-of-the-head-of-ll) | [CPP](./DSA/Linked-List/deletion-of-the-head-of-ll/solution.cpp) | 🟡 Medium | `Linked-List` | `2026-12-01` |
-| 0057 | [914. Deletion of the tail of Linked List](./DSA/Linked-List/deletion-of-the-tail-of-ll) | [CPP](./DSA/Linked-List/deletion-of-the-tail-of-ll/solution.cpp) | 🟡 Medium | `Linked-List` | `2026-12-01` |
-| 0058 | [109. Dijkstra's algorithm](./DSA/Graphs/dijkstra's-algorithm) | [CPP](./DSA/Graphs/dijkstra's-algorithm/solution.cpp) | 🟡 Medium | `Graphs` | `2026-12-16` |
-| 0059 | [66. Edit distance](./DSA/General/edit-distance) | [CPP](./DSA/General/edit-distance/solution.cpp) | 🔴 Hard | `General` | `2026-12-15` |
-| 0060 | [564. Extract Kth Character From The Rope Tree](./DSA/Trees/extract-kth-character-from-the-rope-tree) | [PY](./DSA/Trees/extract-kth-character-from-the-rope-tree/solution.py) | 🟢 Easy | `Trees` | `2026-12-21` |
-| 0061 | [640. Faulty Sensor](./DSA/General/faulty-sensor) | [PY](./DSA/General/faulty-sensor/solution.py) | 🟢 Easy | `General` | `2026-12-21` |
-| 0062 | [812. Find All Palindrome Numbers in a Given Range](./DSA/Strings/find-all-palindrome-numbers-in-a-given-range) | [PY](./DSA/Strings/find-all-palindrome-numbers-in-a-given-range/solution.py) | 🟢 Easy | `Strings` | `2026-12-21` |
-| 0063 | [576. Find All The Lonely Nodes](./DSA/General/find-all-the-lonely-nodes) | [PY](./DSA/General/find-all-the-lonely-nodes/solution.py) | 🟢 Easy | `General` | `2026-12-21` |
-| 0064 | [531. Find Anagram Mappings](./DSA/Strings/find-anagram-mappings) | [PY](./DSA/Strings/find-anagram-mappings/solution.py) | ⚪ Unspecified | `Strings` | `2026-12-20` |
-| 0065 | [157. Find Middle of Linked List](./DSA/Linked-List/find-middle-of-linked-list) | [CPP](./DSA/Linked-List/find-middle-of-linked-list/solution.cpp) | 🟢 Easy | `Linked-List` | `2026-12-06` |
-| 0066 | [814. Find Sum of AP Series](./DSA/General/find-sum-of-ap-series) | [PY](./DSA/General/find-sum-of-ap-series/solution.py) | 🟢 Easy | `General` | `2026-12-22` |
-| 0067 | [167. Find the intersection point of Y LL](./DSA/Linked-List/find-the-intersection-point-of-y-ll) | [PY](./DSA/Linked-List/find-the-intersection-point-of-y-ll/solution.py) | 🟡 Medium | `Linked-List` | `2026-12-18` |
-| 0068 | [998. Find the length of the Linked List](./DSA/Linked-List/find-the-length-of-the-linked-list) | [PY](./DSA/Linked-List/find-the-length-of-the-linked-list/solution.py) | 🟢 Easy | `Linked-List` | `2026-12-23` |
-| 0069 | [132. Find the MST weight](./DSA/General/find-the-mst-weight) | [PY](./DSA/General/find-the-mst-weight/solution.py) | 🟡 Medium | `General` | `2026-12-18` |
-| 0070 | [283. Finding Equilibrium Index in an Array](./DSA/Arrays/finding-equilibrium-index-in-an-array) | [PY](./DSA/Arrays/finding-equilibrium-index-in-an-array/solution.py) | 🟢 Easy | `Arrays` | `2026-12-19` |
-| 0071 | [542. Fixed Point](./DSA/General/fixed-point) | [PY](./DSA/General/fixed-point/solution.py) | ⚪ Unspecified | `General` | `2026-12-20` |
-| 0072 | [651. Flip Game](./DSA/General/flip-game) | [PY](./DSA/General/flip-game/solution.py) | 🟢 Easy | `General` | `2026-12-21` |
-| 0073 | [127. Floyd warshall algorithm](./DSA/General/floyd-warshall-algorithm) | [CPP](./DSA/General/floyd-warshall-algorithm/solution.cpp) | 🔴 Hard | `General` | `2026-12-17` |
-| 0074 | [153. Generate Parentheses](./DSA/Recursion/generate-parentheses) | [PY](./DSA/Recursion/generate-parentheses/solution.py) | 🟡 Medium | `Recursion` | `2026-12-18` |
-| 0075 | [90. Graph Valid Tree](./DSA/Trees/graph-valid-tree) | [CPP](./DSA/Trees/graph-valid-tree/solution.cpp) | ⚪ Unspecified | `Trees` | `2026-12-16` |
-| 0076 | [1041. Greatest of Three Numbers](./DSA/General/greatest-of-three-numbers) | [PY](./DSA/General/greatest-of-three-numbers/solution.py) | 🟢 Easy | `General` | `2026-12-25` |
-| 0077 | [825. Greatest of Two Numbers](./DSA/General/greatest-of-two-numbers) | [PY](./DSA/General/greatest-of-two-numbers/solution.py) | 🟢 Easy | `General` | `2026-12-22` |
-| 0078 | [137. Group Words by Anagrams](./DSA/Strings/group-words-by-anagrams) | [PY](./DSA/Strings/group-words-by-anagrams/solution.py) | 🟡 Medium | `Strings` | `2026-12-18` |
-| 0079 | [543. Hexspeak](./DSA/General/hexspeak) | [PY](./DSA/General/hexspeak/solution.py) | ⚪ Unspecified | `General` | `2026-12-20` |
-| 0080 | [99. House robber](./DSA/General/house-robber) | [CPP](./DSA/General/house-robber/solution.cpp) | 🟡 Medium | `General` | `2026-12-15` |
-| 0081 | [1019. If ElseIf](./DSA/General/if-elseif) | [PY](./DSA/General/if-elseif/solution.py) | 🟢 Easy | `General` | `2026-12-24` |
-| 0082 | [158. Implement Max Heap](./DSA/Heaps/implement-max-heap) | [PY](./DSA/Heaps/implement-max-heap/solution.py) | 🟡 Medium | `Heaps` | `2026-12-18` |
-| 0083 | [140. Implement Min Heap](./DSA/Heaps/implement-min-heap) | [PY](./DSA/Heaps/implement-min-heap/solution.py) | 🟡 Medium | `Heaps` | `2026-12-18` |
-| 0084 | [1028. Input Output](./DSA/General/input-output) | [PY](./DSA/General/input-output/solution.py) | 🟢 Easy | `General` | `2026-12-24` |
-| 0085 | [954. Insertion at the Kth position of Linked List](./DSA/Linked-List/insertion-at-the-kth-position-of-ll) | [CPP](./DSA/Linked-List/insertion-at-the-kth-position-of-ll/solution.cpp) | 🟡 Medium | `Linked-List` | `2026-12-02` |
-| 0086 | [451. Intersection of Three Sorted Arrays](./DSA/Arrays/intersection-of-three-sorted-arrays) | [PY](./DSA/Arrays/intersection-of-three-sorted-arrays/solution.py) | ⚪ Unspecified | `Arrays` | `2026-12-19` |
-| 0087 | [252. Isomorphic Strings](./DSA/Strings/isomorphic-string) | [PY](./DSA/Strings/isomorphic-string/solution.py) | 🟢 Easy | `Strings` | `2026-12-19` |
-| 0088 | [160. Job sequencing Problem](./DSA/General/job-sequencing-problem) | [PY](./DSA/General/job-sequencing-problem/solution.py) | 🟡 Medium | `General` | `2026-12-18` |
-| 0089 | [172. KMP Algorithm or LPS array](./DSA/Arrays/kmp-algorithm-or-lps-array) | [PY](./DSA/Arrays/kmp-algorithm-or-lps-array/solution.py) | 🔴 Hard | `Arrays` | `2026-12-18` |
-| 0090 | [91. Koko eating bananas](./DSA/General/koko-eating-bananas) | [CPP](./DSA/General/koko-eating-bananas/solution.cpp) | 🔴 Hard | `General` | `2026-12-15` |
-| 0091 | [121. Kth largest element in a stream of running integers](./DSA/Heaps/kth-largest-element-in-a-stream-of-running-integers) | [CPP](./DSA/Heaps/kth-largest-element-in-a-stream-of-running-integers/solution.cpp) | 🔴 Hard | `Heaps` | `2026-12-17` |
-| 0092 | [142. Largest BST in Binary Tree](./DSA/Trees/largest-bst-in-binary-tree) | [PY](./DSA/Trees/largest-bst-in-binary-tree/solution.py) | 🔴 Hard | `Trees` | `2026-12-18` |
-| 0093 | [702. Largest Element](./DSA/General/largest-element) | [PY](./DSA/General/largest-element/solution.py) | 🟢 Easy | `General` | `2026-12-20` |
-| 0094 | [547. Largest Unique Number](./DSA/General/largest-unique-number) | [PY](./DSA/General/largest-unique-number/solution.py) | ⚪ Unspecified | `General` | `2026-12-20` |
-| 0095 | [55. LCA in BST](./DSA/Trees/lca-in-bst) | [CPP](./DSA/Trees/lca-in-bst/solution.cpp) | 🟡 Medium | `Trees` | `2026-12-15` |
-| 0096 | [88. Lowest Common Ancestor in BT](./DSA/Trees/lca-in-bt) | [CPP](./DSA/Trees/lca-in-bt/solution.cpp) | 🔴 Hard | `Trees` | `2026-12-16` |
-| 0097 | [832. Left Rotate Array by One](./DSA/Arrays/left-rotate-array-by-one) | [PY](./DSA/Arrays/left-rotate-array-by-one/solution.py) | 🟢 Easy | `Arrays` | `2026-12-22` |
-| 0098 | [838. Linear Search](./DSA/General/linear-search) | [PY](./DSA/General/linear-search/solution.py) | 🟢 Easy | `Binary-Search` | `2026-12-22` |
-| 0099 | [79. Longest Common Prefix](./DSA/General/longest-common-prefix) | [CPP](./DSA/General/longest-common-prefix/solution.cpp) | 🟡 Medium | `General` | `2026-12-15` |
-| 0100 | [108. Longest Increasing Path in a Matrix](./DSA/Arrays/longest-increasing-path-in-a-matrix) | [CPP](./DSA/Arrays/longest-increasing-path-in-a-matrix/solution.cpp) | ⚪ Unspecified | `Arrays` | `2026-12-16` |
-| 0101 | [148. Longest palindromic subsequence](./DSA/General/longest-palindromic-subsequence) | [PY](./DSA/General/longest-palindromic-subsequence/solution.py) | 🟡 Medium | `General` | `2026-12-18` |
-| 0102 | [106. Longest Repeating Character Replacement](./DSA/General/longest-repeating-character-replacement) | [CPP](./DSA/General/longest-repeating-character-replacement/solution.cpp) | 🔴 Hard | `General` | `2026-12-16` |
-| 0103 | [970. Maximum and Minimum Digit in a Number](./DSA/General/maximum-and-minimum-digit-in-a-number) | [PY](./DSA/General/maximum-and-minimum-digit-in-a-number/solution.py) | 🟢 Easy | `General` | `2026-12-23` |
-| 0104 | [213. Maximum Consecutive Ones](./DSA/General/maximum-consecutive-ones) | [PY](./DSA/General/maximum-consecutive-ones/solution.py) | 🟢 Easy | `General` | `2026-12-19` |
-| 0105 | [285. Maximum Product of Three Numbers](./DSA/General/maximum-product-of-three-numbers) | [PY](./DSA/General/maximum-product-of-three-numbers/solution.py) | 🟢 Easy | `General` | `2026-12-19` |
-| 0106 | [815. Maximum Students on a Single Bench](./DSA/General/maximum-students-on-a-single-bench) | [PY](./DSA/General/maximum-students-on-a-single-bench/solution.py) | 🟢 Easy | `General` | `2026-12-22` |
-| 0107 | [96. Maximum Width of BT](./DSA/General/maximum-width-of-bt) | [CPP](./DSA/General/maximum-width-of-bt/solution.cpp) | 🔴 Hard | `General` | `2026-12-16` |
-| 0108 | [115. Maximum Xor with an element from an array](./DSA/Bit-Manipulation/maximum-xor-with-an-element-from-an-array) | [CPP](./DSA/Bit-Manipulation/maximum-xor-with-an-element-from-an-array/solution.cpp) | 🔴 Hard | `Bit-Manipulation` | `2026-12-17` |
-| 0109 | [120. Merge Overlapping Subintervals](./DSA/General/merge-overlapping-subintervals) | [CPP](./DSA/General/merge-overlapping-subintervals/solution.cpp) | ⚪ Unspecified | `General` | `2026-12-17` |
-| 0110 | [165. Minimize Max Distance to Gas Station](./DSA/General/minimise-max-distance-to-gas-stations) | [PY](./DSA/General/minimise-max-distance-to-gas-stations/solution.py) | 🔴 Hard | `General` | `2026-12-18` |
-| 0111 | [377. Minimum Bit Flips to Convert Number](./DSA/Bit-Manipulation/minimum-bit-flips-to-convert-number) | [PY](./DSA/Bit-Manipulation/minimum-bit-flips-to-convert-number/solution.py) | 🟢 Easy | `Bit-Manipulation` | `2026-12-19` |
-| 0112 | [170. Minimum insertions to make string palindrome](./DSA/Strings/minimum-insertions-to-make-string-palindrome) | [PY](./DSA/Strings/minimum-insertions-to-make-string-palindrome/solution.py) | 🔴 Hard | `Strings` | `2026-12-18` |
-| 0113 | [117. Minimum number of bracket reversals to make an expression balanced](./DSA/General/minimum-number-of-bracket-reversals-to-make-an-expression-balanced) | [CPP](./DSA/General/minimum-number-of-bracket-reversals-to-make-an-expression-balanced/solution.cpp) | 🟡 Medium | `General` | `2026-12-17` |
-| 0114 | [150. Minimum number of platforms required for a railway](./DSA/General/minimum-number-of-platforms-required-for-a-railway) | [PY](./DSA/General/minimum-number-of-platforms-required-for-a-railway/solution.py) | 🟡 Medium | `General` | `2026-12-18` |
-| 0115 | [123. Minimum time taken to burn the BT from a given Node](./DSA/General/minimum-time-taken-to-burn-the-bt-from-a-given-node) | [CPP](./DSA/General/minimum-time-taken-to-burn-the-bt-from-a-given-node/solution.cpp) | 🔴 Hard | `General` | `2026-12-17` |
-| 0116 | [994. Minimum Total Operations](./DSA/General/minimum-total-operations) | [PY](./DSA/General/minimum-total-operations/solution.py) | 🟢 Easy | `General` | `2026-12-23` |
-| 0117 | [441. Missing Number In Arithmetic Progression](./DSA/General/missing-number-in-arithmetic-progression) | [PY](./DSA/General/missing-number-in-arithmetic-progression/solution.py) | ⚪ Unspecified | `General` | `2026-12-19` |
-| 0118 | [171. Morris Inorder Traversal](./DSA/Trees/morris-inorder-traversal-) | [PY](./DSA/Trees/morris-inorder-traversal-/solution.py) | 🔴 Hard | `Trees` | `2026-12-18` |
-| 0119 | [130. Morris Preorder Traversal](./DSA/Trees/morris-preorder-traversal-) | [CPP](./DSA/Trees/morris-preorder-traversal-/solution.cpp) | 🔴 Hard | `Trees` | `2026-12-17` |
-| 0120 | [133. N meetings in one room](./DSA/Greedy/n-meetings-in-one-room) | [PY](./DSA/Greedy/n-meetings-in-one-room/solution.py) | 🟡 Medium | `Greedy` | `2026-12-18` |
-| 0121 | [76. N Queen](./DSA/General/n-queen) | [CPP](./DSA/General/n-queen/solution.cpp) | 🔴 Hard | `Backtracking` | `2026-12-15` |
-| 0122 | [125. Ninja's training](./DSA/General/ninja's-training) | [CPP](./DSA/General/ninja's-training/solution.cpp) | 🟡 Medium | `General` | `2026-12-17` |
-| 0123 | [89. Non-overlapping Intervals](./DSA/General/non-overlapping-intervals) | [CPP](./DSA/General/non-overlapping-intervals/solution.cpp) | 🟡 Medium | `General` | `2026-12-16` |
-| 0124 | [100. Number of Connected Components in an Undirected Graph](./DSA/Graphs/number-of-connected-components-in-an-undirected-graph) | [CPP](./DSA/Graphs/number-of-connected-components-in-an-undirected-graph/solution.cpp) | 🟡 Medium | `Graphs` | `2026-12-16` |
-| 0125 | [585. Number of Days in a Month](./DSA/General/number-of-days-in-a-month) | [PY](./DSA/General/number-of-days-in-a-month/solution.py) | ⚪ Unspecified | `General` | `2026-12-20` |
-| 0126 | [145. Number of distinct substrings in a string](./DSA/Strings/number-of-distinct-substrings-in-a-string) | [PY](./DSA/Strings/number-of-distinct-substrings-in-a-string/solution.py) | 🔴 Hard | `Strings` | `2026-12-18` |
-| 0127 | [136. Palindrome partitioning](./DSA/Backtracking/palindrome-partitioning) | [PY](./DSA/Backtracking/palindrome-partitioning/solution.py) | 🔴 Hard | `Backtracking` | `2026-12-18` |
-| 0128 | [349. Palindrome Permutation](./DSA/Recursion/palindrome-permutation) | [PY](./DSA/Recursion/palindrome-permutation/solution.py) | ⚪ Unspecified | `Recursion` | `2026-12-19` |
-| 0129 | [161. Pascal's Triangle I](./DSA/Arrays/pascals-triangle-i) | [PY](./DSA/Arrays/pascals-triangle-i/solution.py) | 🟡 Medium | `Arrays` | `2026-12-18` |
-| 0130 | [953. Pattern 2](./DSA/General/pattern-2) | [PY](./DSA/General/pattern-2/solution.py) | 🟢 Easy | `General` | `2026-12-23` |
-| 0131 | [975. Pattern 3](./DSA/General/pattern-3) | [PY](./DSA/General/pattern-3/solution.py) | 🟢 Easy | `General` | `2026-12-23` |
-| 0132 | [984. Pattern 4](./DSA/General/pattern-4) | [PY](./DSA/General/pattern-4/solution.py) | 🟢 Easy | `General` | `2026-12-23` |
-| 0133 | [986. Pattern 5](./DSA/General/pattern-5) | [PY](./DSA/General/pattern-5/solution.py) | 🟢 Easy | `General` | `2026-12-23` |
-| 0134 | [995. Pattern 6](./DSA/General/pattern-6) | [PY](./DSA/General/pattern-6/solution.py) | 🟢 Easy | `General` | `2026-12-23` |
-| 0135 | [997. Pattern 7](./DSA/General/pattern-7) | [PY](./DSA/General/pattern-7/solution.py) | 🟢 Easy | `General` | `2026-12-23` |
-| 0136 | [599. Perform String Shifts](./DSA/Strings/perform-string-shifts) | [PY](./DSA/Strings/perform-string-shifts/solution.py) | ⚪ Unspecified | `Strings` | `2026-12-20` |
-| 0137 | [166. Power Set](./DSA/General/power-set) | [PY](./DSA/General/power-set/solution.py) | 🟡 Medium | `General` | `2026-12-18` |
-| 0138 | [993. Print 1 to N using Recursion](./DSA/Recursion/print-1-to-n-using-recursion) | [PY](./DSA/Recursion/print-1-to-n-using-recursion/solution.py) | 🟢 Easy | `Recursion` | `2026-12-23` |
-| 0139 | [1030. Print last character of string](./DSA/Strings/print-last-character-of-string) | [PY](./DSA/Strings/print-last-character-of-string/solution.py) | 🟢 Easy | `Strings` | `2026-12-24` |
-| 0140 | [107. Print the matrix in spiral manner](./DSA/Arrays/print-the-matrix-in-spiral-manner) | [CPP](./DSA/Arrays/print-the-matrix-in-spiral-manner/solution.cpp) | 🟡 Medium | `Arrays` | `2026-12-16` |
-| 0141 | [1038. Print X N numbers of times](./DSA/General/print-x-n-numbers-of-times) | [PY](./DSA/General/print-x-n-numbers-of-times/solution.py) | 🟢 Easy | `General` | `2026-12-24` |
-| 0142 | [141. Rabin Karp Algorithm](./DSA/General/rabin-karp-algorithm) | [PY](./DSA/General/rabin-karp-algorithm/solution.py) | 🔴 Hard | `General` | `2026-12-18` |
-| 0143 | [992. Range Sum in BST](./DSA/Trees/range-sum-in-bst) | [PY](./DSA/Trees/range-sum-in-bst/solution.py) | 🟢 Easy | `Trees` | `2026-12-23` |
-| 0144 | [439. Read N Characters Given Read4](./DSA/General/read-n-characters-given-read4) | [PY](./DSA/General/read-n-characters-given-read4/solution.py) | ⚪ Unspecified | `General` | `2026-12-19` |
-| 0145 | [81. Remove Nth node from the back of the LL](./DSA/Linked-List/remove-nth-node-from-the-back-of-the-ll) | [CPP](./DSA/Linked-List/remove-nth-node-from-the-back-of-the-ll/solution.cpp) | 🟡 Medium | `Linked-List` | `2026-12-16` |
-| 0146 | [613. Remove Vowels from a String](./DSA/Strings/remove-vowels-from-a-string) | [PY](./DSA/Strings/remove-vowels-from-a-string/solution.py) | ⚪ Unspecified | `Strings` | `2026-12-20` |
-| 0147 | [294. Reverse a String I](./DSA/Strings/reverse-a-string-i) | [PY](./DSA/Strings/reverse-a-string-i/solution.py) | 🟢 Easy | `Strings` | `2026-12-19` |
-| 0148 | [357. Reverse a String II](./DSA/Strings/reverse-a-string-ii) | [PY](./DSA/Strings/reverse-a-string-ii/solution.py) | 🟢 Easy | `Strings` | `2026-12-19` |
-| 0149 | [741. Reverse an array](./DSA/Arrays/reverse-an-array) | [PY](./DSA/Arrays/reverse-an-array/solution.py) | 🟢 Easy | `Arrays` | `2026-12-21` |
-| 0150 | [152. Reverse Pairs](./DSA/General/reverse-pairs) | [PY](./DSA/General/reverse-pairs/solution.py) | 🔴 Hard | `General` | `2026-12-18` |
-| 0151 | [135. Rod cutting problem](./DSA/General/rod-cutting-problem) | [PY](./DSA/General/rod-cutting-problem/solution.py) | 🔴 Hard | `General` | `2026-12-18` |
-| 0152 | [87. Roman to Integer](./DSA/General/roman-to-integer) | [CPP](./DSA/General/roman-to-integer/solution.cpp) | ⚪ Unspecified | `General` | `2026-12-15` |
-| 0153 | [149. Rotate a LL](./DSA/Linked-List/rotate-a-ll) | [PY](./DSA/Linked-List/rotate-a-ll/solution.py) | 🟡 Medium | `Linked-List` | `2026-12-18` |
-| 0154 | [1029. Search an Element in an Array](./DSA/Arrays/search-an-element-in-an-array) | [PY](./DSA/Arrays/search-an-element-in-an-array/solution.py) | 🟢 Easy | `Arrays` | `2026-12-24` |
-| 0155 | [77. Search in a 2D Matrix](./DSA/Arrays/search-in-a-2d-matrix) | [CPP](./DSA/Arrays/search-in-a-2d-matrix/solution.cpp) | 🟡 Medium | `Arrays` | `2026-12-15` |
-| 0156 | [695. Second Largest Element](./DSA/General/second-largest-element) | [PY](./DSA/General/second-largest-element/solution.py) | 🟢 Easy | `General` | `2026-12-20` |
-| 0157 | [110. Segregate odd and even nodes in Linked List](./DSA/Linked-List/segregate-odd-and-even-nodes-in-ll) | [CPP](./DSA/Linked-List/segregate-odd-and-even-nodes-in-ll/solution.cpp) | 🟡 Medium | `Linked-List` | `2026-12-17` |
-| 0158 | [603. Sentence Similarity](./DSA/General/sentence-similarity) | [PY](./DSA/General/sentence-similarity/solution.py) | ⚪ Unspecified | `General` | `2026-12-20` |
-| 0159 | [69. Serialize and De-serialize BT](./DSA/Trees/serialize-and-de-serialize-bt) | [CPP](./DSA/Trees/serialize-and-de-serialize-bt/solution.cpp) | 🔴 Hard | `Trees` | `2026-12-15` |
-| 0160 | [355. Shortest Word Distance](./DSA/General/shortest-word-distance) | [PY](./DSA/General/shortest-word-distance/solution.py) | ⚪ Unspecified | `General` | `2026-12-19` |
-| 0161 | [63. Single Number - I](./DSA/Bit-Manipulation/single-number---i) | [CPP](./DSA/Bit-Manipulation/single-number---i/solution.cpp) | 🟢 Easy | `Bit-Manipulation` | `2026-12-09` |
-| 0162 | [669. Single-Row Keyboard](./DSA/General/single-row-keyboard) | [PY](./DSA/General/single-row-keyboard/solution.py) | ⚪ Unspecified | `General` | `2026-12-20` |
-| 0163 | [124. Sort LL](./DSA/Linked-List/sort-ll) | [CPP](./DSA/Linked-List/sort-ll/solution.cpp) | 🟡 Medium | `Linked-List` | `2026-12-17` |
-| 0164 | [501. Strobogrammatic Number](./DSA/General/strobogrammatic-number) | [PY](./DSA/General/strobogrammatic-number/solution.py) | ⚪ Unspecified | `General` | `2026-12-19` |
-| 0165 | [128. Subsets II](./DSA/Recursion/subsets-ii) | [CPP](./DSA/Recursion/subsets-ii/solution.cpp) | 🟡 Medium | `Recursion` | `2026-12-17` |
-| 0166 | [92. Sudoku Solver](./DSA/Backtracking/sudoko-solver) | [CPP](./DSA/Backtracking/sudoko-solver/solution.cpp) | 🔴 Hard | `Backtracking` | `2026-12-16` |
-| 0167 | [965. Sum of Digits in a Given Number](./DSA/General/sum-of-digits-in-a-given-number) | [PY](./DSA/General/sum-of-digits-in-a-given-number/solution.py) | 🟢 Easy | `General` | `2026-12-23` |
-| 0168 | [682. Sum of Digits in the Minimum Number](./DSA/General/sum-of-digits-in-the-minimum-number) | [PY](./DSA/General/sum-of-digits-in-the-minimum-number/solution.py) | ⚪ Unspecified | `General` | `2026-12-20` |
-| 0169 | [1040. Sum of first last element in array](./DSA/Arrays/sum-of-first-last-element-in-array) | [PY](./DSA/Arrays/sum-of-first-last-element-in-array/solution.py) | 🟢 Easy | `Arrays` | `2026-12-24` |
-| 0170 | [848. Sum of First N Natural Numbers](./DSA/General/sum-of-first-n-natural-numbers-difficulty) | [PY](./DSA/General/sum-of-first-n-natural-numbers-difficulty/solution.py) | 🟢 Easy | `General` | `2026-12-22` |
-| 0171 | [859. Sum of GP Series](./DSA/General/sum-of-gp-series) | [PY](./DSA/General/sum-of-gp-series/solution.py) | 🟢 Easy | `General` | `2026-12-22` |
-| 0172 | [867. Sum of Numbers in a Given Range](./DSA/General/sum-of-numbers-in-a-given-range) | [PY](./DSA/General/sum-of-numbers-in-a-given-range/solution.py) | 🟢 Easy | `General` | `2026-12-22` |
-| 0173 | [805. Swap Two Numbers](./DSA/General/swap-two-numbers) | [PY](./DSA/General/swap-two-numbers/solution.py) | 🟢 Easy | `General` | `2026-12-21` |
-| 0174 | [98. Top K Frequent Elements](./DSA/General/top-k-frequent-elements) | [CPP](./DSA/General/top-k-frequent-elements/solution.cpp) | ⚪ Unspecified | `General` | `2026-12-15` |
-| 0175 | [Traversal In Linked List](./DSA/Linked-List/traversal-in-linked-list) | [Solution-1](./DSA/Linked-List/traversal-in-linked-list/Solution-1.cpp) | ⚪ Unspecified | `Linked-List` | `2026-11-23` |
-| 0176 | [Practice](./DSA/Recursion/understand-recursion-by-printing) | [PY](./DSA/Recursion/understand-recursion-by-printing/solution.py) | ⚪ Unspecified | `Recursion` | `2026-12-25` |
-| 0177 | [376. Valid Word Abbreviation](./DSA/General/valid-word-abbreviation) | [PY](./DSA/General/valid-word-abbreviation/solution.py) | ⚪ Unspecified | `General` | `2026-12-19` |
-| 0178 | [618. Valid Word Square](./DSA/General/valid-word-square) | [PY](./DSA/General/valid-word-square/solution.py) | ⚪ Unspecified | `General` | `2026-12-20` |
-| 0179 | [811. Winner of the Linked List Game](./DSA/Linked-List/winner-of-the-linked-list-game) | [PY](./DSA/Linked-List/winner-of-the-linked-list-game/solution.py) | 🟢 Easy | `Linked-List` | `2026-12-21` |
-| 0180 | [61. Word Search](./DSA/Backtracking/word-search) | [CPP](./DSA/Backtracking/word-search/solution.cpp) | 🔴 Hard | `Backtracking` | `2026-12-15` |
-| 0181 | [156. Z function](./DSA/General/z-function) | [PY](./DSA/General/z-function/solution.py) | 🔴 Hard | `General` | `2026-12-18` |
+| 0008 | [2D Matrix Sum](./DSA/Arrays/array-processing-2) | [PY](./DSA/Arrays/array-processing-2/solution.py) | ⚪ Unspecified | `Arrays` | `2026-12-25` |
+| 0009 | [508. Array Transformation](./DSA/Arrays/array-transformation) | [PY](./DSA/Arrays/array-transformation/solution.py) | 🟢 Easy | `Arrays` | `2026-12-19` |
+| 0010 | [699. Array Upper Bound](./DSA/Arrays/array-upper-bound) | [PY](./DSA/Arrays/array-upper-bound/solution.py) | 🟢 Easy | `Arrays` | `2026-12-21` |
+| 0011 | [104. Assign Cookies](./DSA/General/assign-cookies) | [CPP](./DSA/General/assign-cookies/solution.cpp) | 🟡 Medium | `General` | `2026-12-15` |
+| 0012 | [85. Asteroid Collision](./DSA/General/asteroid-collision) | [CPP](./DSA/General/asteroid-collision/solution.cpp) | 🟡 Medium | `General` | `2026-12-16` |
+| 0013 | [852. Average of All Elements in an Array](./DSA/Arrays/average-of-all-elements-in-an-array) | [PY](./DSA/Arrays/average-of-all-elements-in-an-array/solution.py) | 🟢 Easy | `Arrays` | `2026-12-22` |
+| 0014 | [164. Balanced Paranthesis](./DSA/General/balanced-paranthesis) | [PY](./DSA/General/balanced-paranthesis/solution.py) | 🟡 Medium | `General` | `2026-12-18` |
+| 0015 | [118. Bellman ford algorithm](./DSA/General/bellman-ford-algorithm) | [CPP](./DSA/General/bellman-ford-algorithm/solution.cpp) | 🔴 Hard | `General` | `2026-12-17` |
+| 0016 | [159. Best time to buy and sell stock III](./DSA/General/best-time-to-buy-and-sell-stock-iii) | [PY](./DSA/General/best-time-to-buy-and-sell-stock-iii/solution.py) | 🔴 Hard | `General` | `2026-12-18` |
+| 0017 | [162. Best time to buy and sell stock IV](./DSA/General/best-time-to-buy-and-sell-stock-iv) | [PY](./DSA/General/best-time-to-buy-and-sell-stock-iv/solution.py) | 🔴 Hard | `General` | `2026-12-18` |
+| 0018 | [494. Bitwise OR of Adjacent Elements](./DSA/Bit-Manipulation/bitwise-or-of-adjacent-elements) | [PY](./DSA/Bit-Manipulation/bitwise-or-of-adjacent-elements/solution.py) | ⚪ Unspecified | `Bit-Manipulation` | `2026-12-19` |
+| 0019 | [154. Book Allocation Problem](./DSA/General/book-allocation-problem) | [PY](./DSA/General/book-allocation-problem/solution.py) | 🔴 Hard | `General` | `2026-12-18` |
+| 0020 | [113. Bottom view of BT](./DSA/Trees/bottom-view-of-bt) | [CPP](./DSA/Trees/bottom-view-of-bt/solution.cpp) | 🟡 Medium | `Trees` | `2026-12-17` |
+| 0021 | [143. Bridges in graph](./DSA/Graphs/bridges-in-graph) | [PY](./DSA/Graphs/bridges-in-graph/solution.py) | 🔴 Hard | `Graphs` | `2026-12-18` |
+| 0022 | [73. Burst balloons](./DSA/General/burst-balloons) | [CPP](./DSA/General/burst-balloons/solution.cpp) | 🔴 Hard | `General` | `2026-12-15` |
+| 0023 | [833. Calculate Frequency of Characters in a String](./DSA/Strings/calculate-frequency-of-characters-in-a-string) | [PY](./DSA/Strings/calculate-frequency-of-characters-in-a-string/solution.py) | 🟢 Easy | `Strings` | `2026-12-22` |
+| 0024 | [988. Calculate the Area of a Circle](./DSA/General/calculate-the-area-of-a-circle) | [PY](./DSA/General/calculate-the-area-of-a-circle/solution.py) | 🟢 Easy | `General` | `2026-12-23` |
+| 0025 | [711. Capitalize First and Last Character of Each Word](./DSA/General/capitalize-first-and-last-character-of-each-word) | [PY](./DSA/General/capitalize-first-and-last-character-of-each-word/solution.py) | 🟢 Easy | `General` | `2026-12-21` |
+| 0026 | [837. Change Case of Each Character in a String](./DSA/Strings/change-case-of-each-character-in-a-string) | [PY](./DSA/Strings/change-case-of-each-character-in-a-string/solution.py) | 🟢 Easy | `Strings` | `2026-12-22` |
+| 0027 | [846. Change Every Letter with the Next Lexicographic](./DSA/Graphs/change-every-letter-with-the-next-lexicographic) | [PY](./DSA/Graphs/change-every-letter-with-the-next-lexicographic/solution.py) | 🟢 Easy | `Graphs` | `2026-12-22` |
+| 0028 | [71. Cheapest flight within K stops](./DSA/Heaps/cheapest-flight-within-k-stops) | [CPP](./DSA/Heaps/cheapest-flight-within-k-stops/solution.cpp) | 🔴 Hard | `Heaps` | `2026-12-15` |
+| 0029 | [745. Check for Perfect Number](./DSA/General/check-for-perfect-number) | [PY](./DSA/General/check-for-perfect-number/solution.py) | 🟢 Easy | `General` | `2026-12-21` |
+| 0030 | [105. Check for symmetrical BTs](./DSA/Trees/check-for-symmetrical-bts) | [CPP](./DSA/Trees/check-for-symmetrical-bts/solution.cpp) | 🟡 Medium | `Trees` | `2026-12-16` |
+| 0031 | [717. Check if a Number is Odd or Not](./DSA/General/check-if-a-number-is-odd-or-not) | [PY](./DSA/General/check-if-a-number-is-odd-or-not/solution.py) | 🟢 Easy | `General` | `2026-12-21` |
+| 0032 | [716. Check if an Array Is Consecutive](./DSA/Arrays/check-if-an-array-is-consecutive) | [PY](./DSA/Arrays/check-if-an-array-is-consecutive/solution.py) | 🟢 Easy | `Arrays` | `2026-12-21` |
+| 0033 | [1001. Check if Given Year is a Leap Year](./DSA/General/check-if-given-year-is-a-leap-year) | [PY](./DSA/General/check-if-given-year-is-a-leap-year/solution.py) | 🟢 Easy | `General` | `2026-12-23` |
+| 0034 | [725. Check if String Is Decomposable Into Value-Equal Substrings](./DSA/Strings/check-if-string-is-decomposable-into-value-equal-substrings) | [PY](./DSA/Strings/check-if-string-is-decomposable-into-value-equal-substrings/solution.py) | 🟢 Easy | `Strings` | `2026-12-21` |
+| 0035 | [743. Check if the Array is Sorted I](./DSA/Arrays/check-if-the-array-is-sorted-i) | [PY](./DSA/Arrays/check-if-the-array-is-sorted-i/solution.py) | 🟢 Easy | `Arrays` | `2026-12-21` |
+| 0036 | [333. Check if the Array is Sorted II](./DSA/Arrays/check-if-the-array-is-sorted-ii) | [PY](./DSA/Arrays/check-if-the-array-is-sorted-ii/solution.py) | 🟢 Easy | `Arrays` | `2026-12-19` |
+| 0037 | [730. Check if the i-th bit is Set or Not](./DSA/Bit-Manipulation/check-if-the-i-th-bit-is-set-or-not) | [PY](./DSA/Bit-Manipulation/check-if-the-i-th-bit-is-set-or-not/solution.py) | 🟢 Easy | `Bit-Manipulation` | `2026-12-21` |
+| 0038 | [134. Clone a LL with random and next pointer](./DSA/Linked-List/clone-a-ll-with-random-and-next-pointer) | [PY](./DSA/Linked-List/clone-a-ll-with-random-and-next-pointer/solution.py) | 🔴 Hard | `Linked-List` | `2026-12-18` |
+| 0039 | [95. Coin change II](./DSA/General/coin-change-ii) | [CPP](./DSA/General/coin-change-ii/solution.cpp) | 🔴 Hard | `General` | `2026-12-16` |
+| 0040 | [865. Concatenate One String to Another](./DSA/Strings/concatenate-one-string-to-another) | [PY](./DSA/Strings/concatenate-one-string-to-another/solution.py) | 🟢 Easy | `Strings` | `2026-12-22` |
+| 0041 | [503. Confusing Number](./DSA/General/confusing-number) | [PY](./DSA/General/confusing-number/solution.py) | ⚪ Unspecified | `General` | `2026-12-19` |
+| 0042 | [173. Construct a BST from a preorder traversal](./DSA/Trees/construct-a-bst-from-a-preorder-traversal) | [PY](./DSA/Trees/construct-a-bst-from-a-preorder-traversal/solution.py) | 🟡 Medium | `Trees` | `2026-12-18` |
+| 0043 | [335. Convert a Number to Hexadecimal](./DSA/General/convert-a-number-to-hexadecimal) | [PY](./DSA/General/convert-a-number-to-hexadecimal/solution.py) | 🟢 Easy | `General` | `2026-12-19` |
+| 0044 | [781. Count all Digits of a Number](./DSA/General/count-all-digits-of-a-number) | [PY](./DSA/General/count-all-digits-of-a-number/solution.py) | 🟢 Easy | `General` | `2026-12-21` |
+| 0045 | [637. Count Houses in a Circular Street](./DSA/Trees/count-houses-in-a-circular-street) | [PY](./DSA/Trees/count-houses-in-a-circular-street/solution.py) | 🟢 Easy | `Trees` | `2026-12-21` |
+| 0046 | [131. Count Inversions](./DSA/General/count-inversions) | [CPP](./DSA/General/count-inversions/solution.cpp) | 🔴 Hard | `General` | `2026-12-17` |
+| 0047 | [854. Count Nodes in Linked List](./DSA/Linked-List/count-nodes-in-linked-list) | [PY](./DSA/Linked-List/count-nodes-in-linked-list/solution.py) | 🟢 Easy | `Linked-List` | `2026-12-22` |
+| 0048 | [873. Count of odd numbers in Array](./DSA/Arrays/count-of-odd-numbers-in-array) | [PY](./DSA/Arrays/count-of-odd-numbers-in-array/solution.py) | 🟢 Easy | `Arrays` | `2026-12-22` |
+| 0049 | [790. Count of Prime Numbers till N](./DSA/General/count-of-prime-numbers-till-n) | [PY](./DSA/General/count-of-prime-numbers-till-n/solution.py) | 🟢 Easy | `General` | `2026-12-21` |
+| 0050 | [163. Count subarrays with given xor K](./DSA/Bit-Manipulation/count-subarrays-with-given-xor-k) | [PY](./DSA/Bit-Manipulation/count-subarrays-with-given-xor-k/solution.py) | 🔴 Hard | `Bit-Manipulation` | `2026-12-18` |
+| 0051 | [535. Count Substrings with Only One Distinct Letter](./DSA/Strings/count-substrings-with-only-one-distinct-letter) | [PY](./DSA/Strings/count-substrings-with-only-one-distinct-letter/solution.py) | ⚪ Unspecified | `Strings` | `2026-12-20` |
+| 0052 | [868. Count the Number of Words in a Given String](./DSA/Strings/count-the-number-of-words-in-a-given-strin) | [PY](./DSA/Strings/count-the-number-of-words-in-a-given-strin/solution.py) | 🟢 Easy | `Strings` | `2026-12-22` |
+| 0053 | [515. Count Triplets with Even XOR Set Bits I](./DSA/Bit-Manipulation/count-triplets-with-even-xor-set-bits-i) | [PY](./DSA/Bit-Manipulation/count-triplets-with-even-xor-set-bits-i/solution.py) | ⚪ Unspecified | `Bit-Manipulation` | `2026-12-19` |
+| 0054 | [882. Count Vowels, Consonants, and Spaces in a String](./DSA/Strings/count-vowels-consonants-and-spaces-in-a-string) | [PY](./DSA/Strings/count-vowels-consonants-and-spaces-in-a-string/solution.py) | 🟢 Easy | `Strings` | `2026-12-22` |
+| 0055 | [518. Counting Elements](./DSA/General/counting-elements) | [PY](./DSA/General/counting-elements/solution.py) | ⚪ Unspecified | `General` | `2026-12-20` |
+| 0056 | [519. Delete N Nodes After M Nodes of a Linked List](./DSA/Linked-List/delete-n-nodes-after-m-nodes-of-a-linked-list) | [PY](./DSA/Linked-List/delete-n-nodes-after-m-nodes-of-a-linked-list/solution.py) | 🟢 Easy | `Linked-List` | `2026-12-21` |
+| 0057 | [901. Deletion of the head of LL](./DSA/Linked-List/deletion-of-the-head-of-ll) | [CPP](./DSA/Linked-List/deletion-of-the-head-of-ll/solution.cpp) | 🟡 Medium | `Linked-List` | `2026-12-01` |
+| 0058 | [914. Deletion of the tail of Linked List](./DSA/Linked-List/deletion-of-the-tail-of-ll) | [CPP](./DSA/Linked-List/deletion-of-the-tail-of-ll/solution.cpp) | 🟡 Medium | `Linked-List` | `2026-12-01` |
+| 0059 | [109. Dijkstra's algorithm](./DSA/Graphs/dijkstra's-algorithm) | [CPP](./DSA/Graphs/dijkstra's-algorithm/solution.cpp) | 🟡 Medium | `Graphs` | `2026-12-16` |
+| 0060 | [66. Edit distance](./DSA/General/edit-distance) | [CPP](./DSA/General/edit-distance/solution.cpp) | 🔴 Hard | `General` | `2026-12-15` |
+| 0061 | [564. Extract Kth Character From The Rope Tree](./DSA/Trees/extract-kth-character-from-the-rope-tree) | [PY](./DSA/Trees/extract-kth-character-from-the-rope-tree/solution.py) | 🟢 Easy | `Trees` | `2026-12-21` |
+| 0062 | [640. Faulty Sensor](./DSA/General/faulty-sensor) | [PY](./DSA/General/faulty-sensor/solution.py) | 🟢 Easy | `General` | `2026-12-21` |
+| 0063 | [812. Find All Palindrome Numbers in a Given Range](./DSA/Strings/find-all-palindrome-numbers-in-a-given-range) | [PY](./DSA/Strings/find-all-palindrome-numbers-in-a-given-range/solution.py) | 🟢 Easy | `Strings` | `2026-12-21` |
+| 0064 | [576. Find All The Lonely Nodes](./DSA/General/find-all-the-lonely-nodes) | [PY](./DSA/General/find-all-the-lonely-nodes/solution.py) | 🟢 Easy | `General` | `2026-12-21` |
+| 0065 | [531. Find Anagram Mappings](./DSA/Strings/find-anagram-mappings) | [PY](./DSA/Strings/find-anagram-mappings/solution.py) | ⚪ Unspecified | `Strings` | `2026-12-20` |
+| 0066 | [157. Find Middle of Linked List](./DSA/Linked-List/find-middle-of-linked-list) | [CPP](./DSA/Linked-List/find-middle-of-linked-list/solution.cpp) | 🟢 Easy | `Linked-List` | `2026-12-06` |
+| 0067 | [814. Find Sum of AP Series](./DSA/General/find-sum-of-ap-series) | [PY](./DSA/General/find-sum-of-ap-series/solution.py) | 🟢 Easy | `General` | `2026-12-22` |
+| 0068 | [167. Find the intersection point of Y LL](./DSA/Linked-List/find-the-intersection-point-of-y-ll) | [PY](./DSA/Linked-List/find-the-intersection-point-of-y-ll/solution.py) | 🟡 Medium | `Linked-List` | `2026-12-18` |
+| 0069 | [998. Find the length of the Linked List](./DSA/Linked-List/find-the-length-of-the-linked-list) | [PY](./DSA/Linked-List/find-the-length-of-the-linked-list/solution.py) | 🟢 Easy | `Linked-List` | `2026-12-23` |
+| 0070 | [132. Find the MST weight](./DSA/General/find-the-mst-weight) | [PY](./DSA/General/find-the-mst-weight/solution.py) | 🟡 Medium | `General` | `2026-12-18` |
+| 0071 | [283. Finding Equilibrium Index in an Array](./DSA/Arrays/finding-equilibrium-index-in-an-array) | [PY](./DSA/Arrays/finding-equilibrium-index-in-an-array/solution.py) | 🟢 Easy | `Arrays` | `2026-12-19` |
+| 0072 | [542. Fixed Point](./DSA/General/fixed-point) | [PY](./DSA/General/fixed-point/solution.py) | ⚪ Unspecified | `General` | `2026-12-20` |
+| 0073 | [651. Flip Game](./DSA/General/flip-game) | [PY](./DSA/General/flip-game/solution.py) | 🟢 Easy | `General` | `2026-12-21` |
+| 0074 | [127. Floyd warshall algorithm](./DSA/General/floyd-warshall-algorithm) | [CPP](./DSA/General/floyd-warshall-algorithm/solution.cpp) | 🔴 Hard | `General` | `2026-12-17` |
+| 0075 | [153. Generate Parentheses](./DSA/Recursion/generate-parentheses) | [PY](./DSA/Recursion/generate-parentheses/solution.py) | 🟡 Medium | `Recursion` | `2026-12-18` |
+| 0076 | [90. Graph Valid Tree](./DSA/Trees/graph-valid-tree) | [CPP](./DSA/Trees/graph-valid-tree/solution.cpp) | ⚪ Unspecified | `Trees` | `2026-12-16` |
+| 0077 | [1041. Greatest of Three Numbers](./DSA/General/greatest-of-three-numbers) | [PY](./DSA/General/greatest-of-three-numbers/solution.py) | 🟢 Easy | `General` | `2026-12-25` |
+| 0078 | [825. Greatest of Two Numbers](./DSA/General/greatest-of-two-numbers) | [PY](./DSA/General/greatest-of-two-numbers/solution.py) | 🟢 Easy | `General` | `2026-12-22` |
+| 0079 | [137. Group Words by Anagrams](./DSA/Strings/group-words-by-anagrams) | [PY](./DSA/Strings/group-words-by-anagrams/solution.py) | 🟡 Medium | `Strings` | `2026-12-18` |
+| 0080 | [543. Hexspeak](./DSA/General/hexspeak) | [PY](./DSA/General/hexspeak/solution.py) | ⚪ Unspecified | `General` | `2026-12-20` |
+| 0081 | [99. House robber](./DSA/General/house-robber) | [CPP](./DSA/General/house-robber/solution.cpp) | 🟡 Medium | `General` | `2026-12-15` |
+| 0082 | [1019. If ElseIf](./DSA/General/if-elseif) | [PY](./DSA/General/if-elseif/solution.py) | 🟢 Easy | `General` | `2026-12-24` |
+| 0083 | [158. Implement Max Heap](./DSA/Heaps/implement-max-heap) | [PY](./DSA/Heaps/implement-max-heap/solution.py) | 🟡 Medium | `Heaps` | `2026-12-18` |
+| 0084 | [140. Implement Min Heap](./DSA/Heaps/implement-min-heap) | [PY](./DSA/Heaps/implement-min-heap/solution.py) | 🟡 Medium | `Heaps` | `2026-12-18` |
+| 0085 | [1028. Input Output](./DSA/General/input-output) | [PY](./DSA/General/input-output/solution.py) | 🟢 Easy | `General` | `2026-12-24` |
+| 0086 | [954. Insertion at the Kth position of Linked List](./DSA/Linked-List/insertion-at-the-kth-position-of-ll) | [CPP](./DSA/Linked-List/insertion-at-the-kth-position-of-ll/solution.cpp) | 🟡 Medium | `Linked-List` | `2026-12-02` |
+| 0087 | [451. Intersection of Three Sorted Arrays](./DSA/Arrays/intersection-of-three-sorted-arrays) | [PY](./DSA/Arrays/intersection-of-three-sorted-arrays/solution.py) | ⚪ Unspecified | `Arrays` | `2026-12-19` |
+| 0088 | [252. Isomorphic Strings](./DSA/Strings/isomorphic-string) | [PY](./DSA/Strings/isomorphic-string/solution.py) | 🟢 Easy | `Strings` | `2026-12-19` |
+| 0089 | [160. Job sequencing Problem](./DSA/General/job-sequencing-problem) | [PY](./DSA/General/job-sequencing-problem/solution.py) | 🟡 Medium | `General` | `2026-12-18` |
+| 0090 | [172. KMP Algorithm or LPS array](./DSA/Arrays/kmp-algorithm-or-lps-array) | [PY](./DSA/Arrays/kmp-algorithm-or-lps-array/solution.py) | 🔴 Hard | `Arrays` | `2026-12-18` |
+| 0091 | [91. Koko eating bananas](./DSA/General/koko-eating-bananas) | [CPP](./DSA/General/koko-eating-bananas/solution.cpp) | 🔴 Hard | `General` | `2026-12-15` |
+| 0092 | [121. Kth largest element in a stream of running integers](./DSA/Heaps/kth-largest-element-in-a-stream-of-running-integers) | [CPP](./DSA/Heaps/kth-largest-element-in-a-stream-of-running-integers/solution.cpp) | 🔴 Hard | `Heaps` | `2026-12-17` |
+| 0093 | [142. Largest BST in Binary Tree](./DSA/Trees/largest-bst-in-binary-tree) | [PY](./DSA/Trees/largest-bst-in-binary-tree/solution.py) | 🔴 Hard | `Trees` | `2026-12-18` |
+| 0094 | [702. Largest Element](./DSA/General/largest-element) | [PY](./DSA/General/largest-element/solution.py) | 🟢 Easy | `General` | `2026-12-20` |
+| 0095 | [547. Largest Unique Number](./DSA/General/largest-unique-number) | [PY](./DSA/General/largest-unique-number/solution.py) | ⚪ Unspecified | `General` | `2026-12-20` |
+| 0096 | [55. LCA in BST](./DSA/Trees/lca-in-bst) | [CPP](./DSA/Trees/lca-in-bst/solution.cpp) | 🟡 Medium | `Trees` | `2026-12-15` |
+| 0097 | [88. Lowest Common Ancestor in BT](./DSA/Trees/lca-in-bt) | [CPP](./DSA/Trees/lca-in-bt/solution.cpp) | 🔴 Hard | `Trees` | `2026-12-16` |
+| 0098 | [832. Left Rotate Array by One](./DSA/Arrays/left-rotate-array-by-one) | [PY](./DSA/Arrays/left-rotate-array-by-one/solution.py) | 🟢 Easy | `Arrays` | `2026-12-22` |
+| 0099 | [838. Linear Search](./DSA/General/linear-search) | [PY](./DSA/General/linear-search/solution.py) | 🟢 Easy | `Binary-Search` | `2026-12-22` |
+| 0100 | [79. Longest Common Prefix](./DSA/General/longest-common-prefix) | [CPP](./DSA/General/longest-common-prefix/solution.cpp) | 🟡 Medium | `General` | `2026-12-15` |
+| 0101 | [108. Longest Increasing Path in a Matrix](./DSA/Arrays/longest-increasing-path-in-a-matrix) | [CPP](./DSA/Arrays/longest-increasing-path-in-a-matrix/solution.cpp) | ⚪ Unspecified | `Arrays` | `2026-12-16` |
+| 0102 | [148. Longest palindromic subsequence](./DSA/General/longest-palindromic-subsequence) | [PY](./DSA/General/longest-palindromic-subsequence/solution.py) | 🟡 Medium | `General` | `2026-12-18` |
+| 0103 | [106. Longest Repeating Character Replacement](./DSA/General/longest-repeating-character-replacement) | [CPP](./DSA/General/longest-repeating-character-replacement/solution.cpp) | 🔴 Hard | `General` | `2026-12-16` |
+| 0104 | [970. Maximum and Minimum Digit in a Number](./DSA/General/maximum-and-minimum-digit-in-a-number) | [PY](./DSA/General/maximum-and-minimum-digit-in-a-number/solution.py) | 🟢 Easy | `General` | `2026-12-23` |
+| 0105 | [213. Maximum Consecutive Ones](./DSA/General/maximum-consecutive-ones) | [PY](./DSA/General/maximum-consecutive-ones/solution.py) | 🟢 Easy | `General` | `2026-12-19` |
+| 0106 | [285. Maximum Product of Three Numbers](./DSA/General/maximum-product-of-three-numbers) | [PY](./DSA/General/maximum-product-of-three-numbers/solution.py) | 🟢 Easy | `General` | `2026-12-19` |
+| 0107 | [815. Maximum Students on a Single Bench](./DSA/General/maximum-students-on-a-single-bench) | [PY](./DSA/General/maximum-students-on-a-single-bench/solution.py) | 🟢 Easy | `General` | `2026-12-22` |
+| 0108 | [96. Maximum Width of BT](./DSA/General/maximum-width-of-bt) | [CPP](./DSA/General/maximum-width-of-bt/solution.cpp) | 🔴 Hard | `General` | `2026-12-16` |
+| 0109 | [115. Maximum Xor with an element from an array](./DSA/Bit-Manipulation/maximum-xor-with-an-element-from-an-array) | [CPP](./DSA/Bit-Manipulation/maximum-xor-with-an-element-from-an-array/solution.cpp) | 🔴 Hard | `Bit-Manipulation` | `2026-12-17` |
+| 0110 | [120. Merge Overlapping Subintervals](./DSA/General/merge-overlapping-subintervals) | [CPP](./DSA/General/merge-overlapping-subintervals/solution.cpp) | ⚪ Unspecified | `General` | `2026-12-17` |
+| 0111 | [165. Minimize Max Distance to Gas Station](./DSA/General/minimise-max-distance-to-gas-stations) | [PY](./DSA/General/minimise-max-distance-to-gas-stations/solution.py) | 🔴 Hard | `General` | `2026-12-18` |
+| 0112 | [377. Minimum Bit Flips to Convert Number](./DSA/Bit-Manipulation/minimum-bit-flips-to-convert-number) | [PY](./DSA/Bit-Manipulation/minimum-bit-flips-to-convert-number/solution.py) | 🟢 Easy | `Bit-Manipulation` | `2026-12-19` |
+| 0113 | [170. Minimum insertions to make string palindrome](./DSA/Strings/minimum-insertions-to-make-string-palindrome) | [PY](./DSA/Strings/minimum-insertions-to-make-string-palindrome/solution.py) | 🔴 Hard | `Strings` | `2026-12-18` |
+| 0114 | [117. Minimum number of bracket reversals to make an expression balanced](./DSA/General/minimum-number-of-bracket-reversals-to-make-an-expression-balanced) | [CPP](./DSA/General/minimum-number-of-bracket-reversals-to-make-an-expression-balanced/solution.cpp) | 🟡 Medium | `General` | `2026-12-17` |
+| 0115 | [150. Minimum number of platforms required for a railway](./DSA/General/minimum-number-of-platforms-required-for-a-railway) | [PY](./DSA/General/minimum-number-of-platforms-required-for-a-railway/solution.py) | 🟡 Medium | `General` | `2026-12-18` |
+| 0116 | [123. Minimum time taken to burn the BT from a given Node](./DSA/General/minimum-time-taken-to-burn-the-bt-from-a-given-node) | [CPP](./DSA/General/minimum-time-taken-to-burn-the-bt-from-a-given-node/solution.cpp) | 🔴 Hard | `General` | `2026-12-17` |
+| 0117 | [994. Minimum Total Operations](./DSA/General/minimum-total-operations) | [PY](./DSA/General/minimum-total-operations/solution.py) | 🟢 Easy | `General` | `2026-12-23` |
+| 0118 | [441. Missing Number In Arithmetic Progression](./DSA/General/missing-number-in-arithmetic-progression) | [PY](./DSA/General/missing-number-in-arithmetic-progression/solution.py) | ⚪ Unspecified | `General` | `2026-12-19` |
+| 0119 | [171. Morris Inorder Traversal](./DSA/Trees/morris-inorder-traversal-) | [PY](./DSA/Trees/morris-inorder-traversal-/solution.py) | 🔴 Hard | `Trees` | `2026-12-18` |
+| 0120 | [130. Morris Preorder Traversal](./DSA/Trees/morris-preorder-traversal-) | [CPP](./DSA/Trees/morris-preorder-traversal-/solution.cpp) | 🔴 Hard | `Trees` | `2026-12-17` |
+| 0121 | [133. N meetings in one room](./DSA/Greedy/n-meetings-in-one-room) | [PY](./DSA/Greedy/n-meetings-in-one-room/solution.py) | 🟡 Medium | `Greedy` | `2026-12-18` |
+| 0122 | [76. N Queen](./DSA/General/n-queen) | [CPP](./DSA/General/n-queen/solution.cpp) | 🔴 Hard | `Backtracking` | `2026-12-15` |
+| 0123 | [125. Ninja's training](./DSA/General/ninja's-training) | [CPP](./DSA/General/ninja's-training/solution.cpp) | 🟡 Medium | `General` | `2026-12-17` |
+| 0124 | [89. Non-overlapping Intervals](./DSA/General/non-overlapping-intervals) | [CPP](./DSA/General/non-overlapping-intervals/solution.cpp) | 🟡 Medium | `General` | `2026-12-16` |
+| 0125 | [100. Number of Connected Components in an Undirected Graph](./DSA/Graphs/number-of-connected-components-in-an-undirected-graph) | [CPP](./DSA/Graphs/number-of-connected-components-in-an-undirected-graph/solution.cpp) | 🟡 Medium | `Graphs` | `2026-12-16` |
+| 0126 | [585. Number of Days in a Month](./DSA/General/number-of-days-in-a-month) | [PY](./DSA/General/number-of-days-in-a-month/solution.py) | ⚪ Unspecified | `General` | `2026-12-20` |
+| 0127 | [145. Number of distinct substrings in a string](./DSA/Strings/number-of-distinct-substrings-in-a-string) | [PY](./DSA/Strings/number-of-distinct-substrings-in-a-string/solution.py) | 🔴 Hard | `Strings` | `2026-12-18` |
+| 0128 | [136. Palindrome partitioning](./DSA/Backtracking/palindrome-partitioning) | [PY](./DSA/Backtracking/palindrome-partitioning/solution.py) | 🔴 Hard | `Backtracking` | `2026-12-18` |
+| 0129 | [349. Palindrome Permutation](./DSA/Recursion/palindrome-permutation) | [PY](./DSA/Recursion/palindrome-permutation/solution.py) | ⚪ Unspecified | `Recursion` | `2026-12-19` |
+| 0130 | [161. Pascal's Triangle I](./DSA/Arrays/pascals-triangle-i) | [PY](./DSA/Arrays/pascals-triangle-i/solution.py) | 🟡 Medium | `Arrays` | `2026-12-18` |
+| 0131 | [953. Pattern 2](./DSA/General/pattern-2) | [PY](./DSA/General/pattern-2/solution.py) | 🟢 Easy | `General` | `2026-12-23` |
+| 0132 | [975. Pattern 3](./DSA/General/pattern-3) | [PY](./DSA/General/pattern-3/solution.py) | 🟢 Easy | `General` | `2026-12-23` |
+| 0133 | [984. Pattern 4](./DSA/General/pattern-4) | [PY](./DSA/General/pattern-4/solution.py) | 🟢 Easy | `General` | `2026-12-23` |
+| 0134 | [986. Pattern 5](./DSA/General/pattern-5) | [PY](./DSA/General/pattern-5/solution.py) | 🟢 Easy | `General` | `2026-12-23` |
+| 0135 | [995. Pattern 6](./DSA/General/pattern-6) | [PY](./DSA/General/pattern-6/solution.py) | 🟢 Easy | `General` | `2026-12-23` |
+| 0136 | [997. Pattern 7](./DSA/General/pattern-7) | [PY](./DSA/General/pattern-7/solution.py) | 🟢 Easy | `General` | `2026-12-23` |
+| 0137 | [599. Perform String Shifts](./DSA/Strings/perform-string-shifts) | [PY](./DSA/Strings/perform-string-shifts/solution.py) | ⚪ Unspecified | `Strings` | `2026-12-20` |
+| 0138 | [166. Power Set](./DSA/General/power-set) | [PY](./DSA/General/power-set/solution.py) | 🟡 Medium | `General` | `2026-12-18` |
+| 0139 | [993. Print 1 to N using Recursion](./DSA/Recursion/print-1-to-n-using-recursion) | [PY](./DSA/Recursion/print-1-to-n-using-recursion/solution.py) | 🟢 Easy | `Recursion` | `2026-12-23` |
+| 0140 | [1030. Print last character of string](./DSA/Strings/print-last-character-of-string) | [PY](./DSA/Strings/print-last-character-of-string/solution.py) | 🟢 Easy | `Strings` | `2026-12-24` |
+| 0141 | [107. Print the matrix in spiral manner](./DSA/Arrays/print-the-matrix-in-spiral-manner) | [CPP](./DSA/Arrays/print-the-matrix-in-spiral-manner/solution.cpp) | 🟡 Medium | `Arrays` | `2026-12-16` |
+| 0142 | [1038. Print X N numbers of times](./DSA/General/print-x-n-numbers-of-times) | [PY](./DSA/General/print-x-n-numbers-of-times/solution.py) | 🟢 Easy | `General` | `2026-12-24` |
+| 0143 | [141. Rabin Karp Algorithm](./DSA/General/rabin-karp-algorithm) | [PY](./DSA/General/rabin-karp-algorithm/solution.py) | 🔴 Hard | `General` | `2026-12-18` |
+| 0144 | [992. Range Sum in BST](./DSA/Trees/range-sum-in-bst) | [PY](./DSA/Trees/range-sum-in-bst/solution.py) | 🟢 Easy | `Trees` | `2026-12-23` |
+| 0145 | [439. Read N Characters Given Read4](./DSA/General/read-n-characters-given-read4) | [PY](./DSA/General/read-n-characters-given-read4/solution.py) | ⚪ Unspecified | `General` | `2026-12-19` |
+| 0146 | [81. Remove Nth node from the back of the LL](./DSA/Linked-List/remove-nth-node-from-the-back-of-the-ll) | [CPP](./DSA/Linked-List/remove-nth-node-from-the-back-of-the-ll/solution.cpp) | 🟡 Medium | `Linked-List` | `2026-12-16` |
+| 0147 | [613. Remove Vowels from a String](./DSA/Strings/remove-vowels-from-a-string) | [PY](./DSA/Strings/remove-vowels-from-a-string/solution.py) | ⚪ Unspecified | `Strings` | `2026-12-20` |
+| 0148 | [294. Reverse a String I](./DSA/Strings/reverse-a-string-i) | [PY](./DSA/Strings/reverse-a-string-i/solution.py) | 🟢 Easy | `Strings` | `2026-12-19` |
+| 0149 | [357. Reverse a String II](./DSA/Strings/reverse-a-string-ii) | [PY](./DSA/Strings/reverse-a-string-ii/solution.py) | 🟢 Easy | `Strings` | `2026-12-19` |
+| 0150 | [741. Reverse an array](./DSA/Arrays/reverse-an-array) | [PY](./DSA/Arrays/reverse-an-array/solution.py) | 🟢 Easy | `Arrays` | `2026-12-21` |
+| 0151 | [152. Reverse Pairs](./DSA/General/reverse-pairs) | [PY](./DSA/General/reverse-pairs/solution.py) | 🔴 Hard | `General` | `2026-12-18` |
+| 0152 | [135. Rod cutting problem](./DSA/General/rod-cutting-problem) | [PY](./DSA/General/rod-cutting-problem/solution.py) | 🔴 Hard | `General` | `2026-12-18` |
+| 0153 | [87. Roman to Integer](./DSA/General/roman-to-integer) | [CPP](./DSA/General/roman-to-integer/solution.cpp) | ⚪ Unspecified | `General` | `2026-12-15` |
+| 0154 | [149. Rotate a LL](./DSA/Linked-List/rotate-a-ll) | [PY](./DSA/Linked-List/rotate-a-ll/solution.py) | 🟡 Medium | `Linked-List` | `2026-12-18` |
+| 0155 | [1029. Search an Element in an Array](./DSA/Arrays/search-an-element-in-an-array) | [PY](./DSA/Arrays/search-an-element-in-an-array/solution.py) | 🟢 Easy | `Arrays` | `2026-12-24` |
+| 0156 | [77. Search in a 2D Matrix](./DSA/Arrays/search-in-a-2d-matrix) | [CPP](./DSA/Arrays/search-in-a-2d-matrix/solution.cpp) | 🟡 Medium | `Arrays` | `2026-12-15` |
+| 0157 | [695. Second Largest Element](./DSA/General/second-largest-element) | [PY](./DSA/General/second-largest-element/solution.py) | 🟢 Easy | `General` | `2026-12-20` |
+| 0158 | [110. Segregate odd and even nodes in Linked List](./DSA/Linked-List/segregate-odd-and-even-nodes-in-ll) | [CPP](./DSA/Linked-List/segregate-odd-and-even-nodes-in-ll/solution.cpp) | 🟡 Medium | `Linked-List` | `2026-12-17` |
+| 0159 | [603. Sentence Similarity](./DSA/General/sentence-similarity) | [PY](./DSA/General/sentence-similarity/solution.py) | ⚪ Unspecified | `General` | `2026-12-20` |
+| 0160 | [69. Serialize and De-serialize BT](./DSA/Trees/serialize-and-de-serialize-bt) | [CPP](./DSA/Trees/serialize-and-de-serialize-bt/solution.cpp) | 🔴 Hard | `Trees` | `2026-12-15` |
+| 0161 | [355. Shortest Word Distance](./DSA/General/shortest-word-distance) | [PY](./DSA/General/shortest-word-distance/solution.py) | ⚪ Unspecified | `General` | `2026-12-19` |
+| 0162 | [63. Single Number - I](./DSA/Bit-Manipulation/single-number---i) | [CPP](./DSA/Bit-Manipulation/single-number---i/solution.cpp) | 🟢 Easy | `Bit-Manipulation` | `2026-12-09` |
+| 0163 | [669. Single-Row Keyboard](./DSA/General/single-row-keyboard) | [PY](./DSA/General/single-row-keyboard/solution.py) | ⚪ Unspecified | `General` | `2026-12-20` |
+| 0164 | [124. Sort LL](./DSA/Linked-List/sort-ll) | [CPP](./DSA/Linked-List/sort-ll/solution.cpp) | 🟡 Medium | `Linked-List` | `2026-12-17` |
+| 0165 | [501. Strobogrammatic Number](./DSA/General/strobogrammatic-number) | [PY](./DSA/General/strobogrammatic-number/solution.py) | ⚪ Unspecified | `General` | `2026-12-19` |
+| 0166 | [128. Subsets II](./DSA/Recursion/subsets-ii) | [CPP](./DSA/Recursion/subsets-ii/solution.cpp) | 🟡 Medium | `Recursion` | `2026-12-17` |
+| 0167 | [92. Sudoku Solver](./DSA/Backtracking/sudoko-solver) | [CPP](./DSA/Backtracking/sudoko-solver/solution.cpp) | 🔴 Hard | `Backtracking` | `2026-12-16` |
+| 0168 | [965. Sum of Digits in a Given Number](./DSA/General/sum-of-digits-in-a-given-number) | [PY](./DSA/General/sum-of-digits-in-a-given-number/solution.py) | 🟢 Easy | `General` | `2026-12-23` |
+| 0169 | [682. Sum of Digits in the Minimum Number](./DSA/General/sum-of-digits-in-the-minimum-number) | [PY](./DSA/General/sum-of-digits-in-the-minimum-number/solution.py) | ⚪ Unspecified | `General` | `2026-12-20` |
+| 0170 | [1040. Sum of first last element in array](./DSA/Arrays/sum-of-first-last-element-in-array) | [PY](./DSA/Arrays/sum-of-first-last-element-in-array/solution.py) | 🟢 Easy | `Arrays` | `2026-12-24` |
+| 0171 | [848. Sum of First N Natural Numbers](./DSA/General/sum-of-first-n-natural-numbers-difficulty) | [PY](./DSA/General/sum-of-first-n-natural-numbers-difficulty/solution.py) | 🟢 Easy | `General` | `2026-12-22` |
+| 0172 | [859. Sum of GP Series](./DSA/General/sum-of-gp-series) | [PY](./DSA/General/sum-of-gp-series/solution.py) | 🟢 Easy | `General` | `2026-12-22` |
+| 0173 | [867. Sum of Numbers in a Given Range](./DSA/General/sum-of-numbers-in-a-given-range) | [PY](./DSA/General/sum-of-numbers-in-a-given-range/solution.py) | 🟢 Easy | `General` | `2026-12-22` |
+| 0174 | [805. Swap Two Numbers](./DSA/General/swap-two-numbers) | [PY](./DSA/General/swap-two-numbers/solution.py) | 🟢 Easy | `General` | `2026-12-21` |
+| 0175 | [98. Top K Frequent Elements](./DSA/General/top-k-frequent-elements) | [CPP](./DSA/General/top-k-frequent-elements/solution.cpp) | ⚪ Unspecified | `General` | `2026-12-15` |
+| 0176 | [Traversal In Linked List](./DSA/Linked-List/traversal-in-linked-list) | [Solution-1](./DSA/Linked-List/traversal-in-linked-list/Solution-1.cpp) | ⚪ Unspecified | `Linked-List` | `2026-11-23` |
+| 0177 | [Practice](./DSA/Recursion/understand-recursion-by-printing) | [PY](./DSA/Recursion/understand-recursion-by-printing/solution.py) | ⚪ Unspecified | `Recursion` | `2026-12-25` |
+| 0178 | [376. Valid Word Abbreviation](./DSA/General/valid-word-abbreviation) | [PY](./DSA/General/valid-word-abbreviation/solution.py) | ⚪ Unspecified | `General` | `2026-12-19` |
+| 0179 | [618. Valid Word Square](./DSA/General/valid-word-square) | [PY](./DSA/General/valid-word-square/solution.py) | ⚪ Unspecified | `General` | `2026-12-20` |
+| 0180 | [811. Winner of the Linked List Game](./DSA/Linked-List/winner-of-the-linked-list-game) | [PY](./DSA/Linked-List/winner-of-the-linked-list-game/solution.py) | 🟢 Easy | `Linked-List` | `2026-12-21` |
+| 0181 | [61. Word Search](./DSA/Backtracking/word-search) | [CPP](./DSA/Backtracking/word-search/solution.cpp) | 🔴 Hard | `Backtracking` | `2026-12-15` |
+| 0182 | [156. Z function](./DSA/General/z-function) | [PY](./DSA/General/z-function/solution.py) | 🔴 Hard | `General` | `2026-12-18` |
 
 ---
 
